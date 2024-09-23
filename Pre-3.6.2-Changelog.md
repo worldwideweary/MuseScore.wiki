@@ -1,6 +1,7 @@
 My attempt at being thorough through MuseScore observations.
 
-1. First Issue - Fix #269404: The ending text of a text line now incorporates the user defined vertical placement.  
+# 1. First Issue
+Fix #269404: The ending text of a text line now incorporates the user defined vertical placement.  
 **2017.01.05** - Inquiry: https://musescore.org/en/node/154106  
 **2018.02.13** - Issue: https://musescore.org/en/node/269404  
 **2018.04.04** - Pull Request: https://github.com/musescore/MuseScore/pull/3603, https://musescore.org/en/node/271041  
