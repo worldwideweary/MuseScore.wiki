@@ -49,6 +49,7 @@ Potential TODO backport from master to "3.7"?
 
 
 # Conversation/Chronology/Issues 
+## 2024
 
 2024.04.10 - Only play sound during playback, and not editing [_Merged into "3.7"_]
 * https://musescore.org/en/node/362738
