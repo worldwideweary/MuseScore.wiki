@@ -28,26 +28,6 @@ Unassorted:
 
 *** 
 
-Potential TODO backport from master to "3.7"?
-* Grace notes offset fix #12469: https://github.com/musescore/MuseScore/pull/12469
-
--- Flat slurs...
-
-2021.06.19 - Fingering-text should be given an additional style option for single-multi voiced [Personal: Adv. Pref to be translated to style]
-* https://musescore.org/en/node/322320
-
-***
-
-
-
-
-
-
-
-
-
-
-
 # Conversation/Chronology/Issues 
 ## 2024
 
