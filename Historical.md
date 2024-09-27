@@ -47,6 +47,10 @@ Unassorted:
 * https://musescore.org/en/node/359639
 * "Hackable margins per section"
 
+## 2023
+2022.04.10 - Fretboard plugin updated to include auto-forward / replacement 
+* https://musescore.org/en/node/295404#comment-1185554
+
 ## 2022
 
 2022.10.22 - Text Lines: centered text automatically (and with angle) [_Fixed in personal_]
@@ -513,9 +517,8 @@ https://musescore.org/en/node/124636
 * https://github.com/musescore/MuseScore/pull/5321 (2019.09.16)
 * https://github.com/musescore/MuseScore/pull/5685 (2020.02.09)
 
+2016.05.04 - Allow correct playback of cross-staff/voice arpeggios
+* https://musescore.org/en/node/65806
+
 2016.05.03 - First personal post/question to MuseScore - "Horizontal Flag Flip" 
 * https://musescore.org/en/node/109706
-
-
-2015.06.18 - Allow correct playback of cross-staff/voice arpeggios
-* https://musescore.org/en/node/65806
