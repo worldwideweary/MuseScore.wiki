@@ -51,6 +51,9 @@ Potential TODO backport from master to "3.7"?
 # Conversation/Chronology/Issues 
 ## 2024
 
+2024.09.07 - Make Lasso Selection default behavior (instead of hand/drag tool)? [_Merged into personal_]
+* https://musescore.org/en/node/368298
+
 2024.04.10 - Only play sound during playback, and not editing [_Merged into "3.7"_]
 * https://musescore.org/en/node/362738
 
