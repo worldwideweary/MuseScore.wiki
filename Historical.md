@@ -140,6 +140,8 @@ End of "3.x"
 
 
 # Conversation/Chronology/Issues 
+Pull requests will be redundant (already mentioned above) but I wanted to get these in so that I didn't need to scour the forums to have them in one place
+
 ## 2024
 
 2024.09.07 - Make Lasso Selection default behavior (instead of hand/drag tool)? [_Merged into personal_]
