@@ -1,9 +1,11 @@
 My attempt at being thorough through MuseScore observations. 
 
+# Historical personal pull requests from 3.6.2 and before:
+
 ### 1. First Issue - Fix #269404: The ending text of a text line now incorporates the user defined vertical placement.  
 **2017.01.05** - Inquiry: https://musescore.org/en/node/154106  
 **2018.02.13** - Issue: https://musescore.org/en/node/269404  
-**2018.04.04** - Pull Request: https://github.com/musescore/MuseScore/pull/3603, https://musescore.org/en/node/271041  
+**2018.04.04** - **Pull Request**: https://github.com/musescore/MuseScore/pull/3603, https://musescore.org/en/node/271041  
 Observation: Reiterates my mindset at the time: The suggestion stayed as a mere suggestion for over a year, and then I finally figured I'd need to do it myself and attempted a source-code change in order to be able to go from:  
 ![image](https://github.com/user-attachments/assets/9e46b11e-328c-43aa-808c-097fba4935f2)  
 to this (amongst other things):
@@ -16,17 +18,225 @@ rather than:
 
 ***
 
-### 2. 
+### 2. [Command] Next/Previous System shortcut
+* 2020.01.09 - https://github.com/musescore/MuseScore/pull/5596
+* 2019.08.25 - **PR**: https://musescore.org/en/node/293732  
+Wasn't merged, but would become part of another PR
+
+
+### 3. Highlight Palette-Search text upon issuing keyboard shortcut command
+* 2020.02.02 - https://musescore.org/en/node/300485
+* 2020.02.04 - https://musescore.org/en/node/300596
+* 2020.02.04 - **PR**: https://github.com/musescore/MuseScore/pull/5670
+
+### 4. Similar Beat Filter
+* 2019.10.04 - Issue: https://musescore.org/en/node/295235
+* 2020.01.24 - **PR**: https://github.com/musescore/MuseScore/pull/5637
+* 2020.06.06 - Manually merged into 3.x
+* 2020.09.09 - Issue: https://musescore.org/en/node/310223 (Shortened measures problem)
+* 2020.09.09 - Fix: https://github.com/musescore/MuseScore/pull/6547
+* 2020.11.23 - Merged into 3.x
+
+### 5. Diatonic transpose shortcuts (keep degree alterations) 
+* 2020.01.02 - https://musescore.org/en/node/299191
+* 2020.01.02 - **PR**: https://github.com/musescore/MuseScore/pull/5577
+* 2020.06.06 - Manually merged into 3.x
+* 2020.09.12 - Update: https://musescore.org/en/node/310373 (Play sound and update OnScreen Keyboard)
+* **PR** https://github.com/musescore/MuseScore/pull/6553
+Observation: This needed some efficiency gains later applied in [personal]
+
+### 6. Page-Width shortcut (toggles between that and previous zoom level)
+* 2019.10.04 - https://musescore.org/en/node/295257
+* 2019.12.28 - **PR**: https://github.com/musescore/MuseScore/pull/5564
+* 2020.06.06 - Manually merged into 3.x
+
+### 7. More Default Zoom Preferences
+* 2015.07.10 - Issue(s): https://musescore.org/en/node/68431
+* 2020.01.20 - **PR**: https://github.com/musescore/MuseScore/pull/5623
+* 2020.06.06 - Manually merged into 3.x
+
+### 8. Go to first empty trailing measure / Go to top staff / Go to previous or next system
+* 2020.01.18 - https://musescore.org/en/node/299829
+* **PR**: https://github.com/musescore/MuseScore/pull/5620
+* 2020.06.06 - Manually merged into 3.x
+* 2020.06.17 - Update (Fix potential crash): https://github.com/musescore/MuseScore/pull/6223
+* 2020.08.12 - Update (Handle Multimeasure rests) https://github.com/musescore/MuseScore/pull/6444
+
+### Aside fix: Vertical frame drag bug
+* 2020.06.29 - https://github.com/musescore/MuseScore/pull/6308
+
+### Aside fix: Fix palette search shortcut functionality
+* 2020.11.02 - https://github.com/musescore/MuseScore/pull/6802
+
+### 9. Gonville's system bracket offset
+* 2020.08.13 - **PR**: https://github.com/musescore/MuseScore/pull/6445
+* 2020.09.02 - Manually merged
+
+### 10. Get Transpose up/down commands to work on a range instead of score-wide
+* 2019.09.29 - https://musescore.org/en/node/295020
+* 2019.12.30 - **PR**: https://github.com/musescore/MuseScore/pull/5568
+* 2020.06.06 - Manually merged into 3.x
+* 2020.11.23 - Merged into master branch
+
+### 11. Update "pure" line bracket to not extend vertically beyond staff/system
+* 2020.11.23 - **PR** - https://github.com/musescore/MuseScore/pull/6907
+* 2020.11.23 - https://musescore.org/en/node/313433 
+
+### 12. Navigation Commands: Next/Prev Frame, Next/Prev Section, Go to recent playback cursor position
+* 2020.11.14 - **PR**: https://github.com/musescore/MuseScore/pull/6858
+
+### 13. Glissandos collide with double-digit start fretmarks
+* 2020.10.16 - **PR**: https://github.com/musescore/MuseScore/pull/6680
+* 2020.11.30 - Merged
+
+### 14. Provide extra non-toggled post-application versions of accidental commands
+* 2020.11.24 - **PR**: https://github.com/musescore/MuseScore/pull/6921
+* 2020.11.24 - Merged
+* 2019.11.21 - Request: https://musescore.org/en/node/297458
+
+### 15. Let fretboard diagrams include open strings with multiple dots
+* 2020.12.03 - **PR**: https://github.com/musescore/MuseScore/pull/7004
+* 2020.12.08 - Merged
+* 2020.09.28 - Issue: https://musescore.org/en/node/311039
+
+
+### 16. Correct focus-in problem when a dialog box is open
+* 2020.12.03 - **PR**: https://github.com/musescore/MuseScore/pull/7005
+
 
 ***
+About this time domain here is when 3.6.2 was clamped down/feature freezed
+*** 
 
-Unassorted:  
-2016.08.23 - Disable mouse input, Keep mouse as pointing device when entering notes from computer keyboard
+### 17. Fretboard Diagrams - Several strings are shown incorrectly as unplayed
+* 2021.01.28 - https://musescore.org/en/node/316504
+* 2021.02.29 - **PR** - https://github.com/musescore/MuseScore/pull/7455
+* Unmerged into 3.6.x
+***
+
+### 18. Give playback cursor a distinct color preference
+* 2021.02.10 - **PR**: https://github.com/musescore/MuseScore/pull/7458
+* 2018.08.21 - Issue: https://musescore.org/en/node/275483
+* Unmerged into 3.6.x
+* 2021.03.09 - Merged into 3.x
+
+### 19. Onscreen Keyboard now showing actual note events (Trills/Tremolos/Etc)
+* 2021.02.12 - **PR**: https://github.com/musescore/MuseScore/pull/7481
+* 2020.12.06 - https://musescore.org/en/node/314060
+* Unmerged into 3.6.x
+
+### 20. SVG honors z-order of staff-lines and includes Staff Type Changes
+2021.02.06 - https://musescore.org/en/node/317084
+2021.02.07 - **PR**: https://github.com/musescore/MuseScore/pull/7443
+Status: Unmerged into 3.x, but brought into "PR #9000" which became "MuseScore Evolution", along with the above unmerged PRs
+
+End of "3.x"
+
+## MuseScore4 Aside:
+2023.03.20 - Page Background Wallpaper is reset when restarting the program
+* https://github.com/musescore/MuseScore/issues/16930
+2023.10.08 - Zero overscroll when canvas' [limit scroll area to page borders] enabled
+* https://github.com/musescore/MuseScore/issues/18618
+
+## "3.7" Pull Requests:
+
+2023.08.13 - Plugin Creator: Automatically reload .qml file when executing + provide save/load shortcuts
+* https://github.com/Jojo-Schmitz/MuseScore/pull/155
+* https://github.com/Jojo-Schmitz/MuseScore/pull/156
+
+2024.02.16 - [Enhancement] [Advanced Preference] Disable mouse-based note entry, and instead select notes/rests while retaining Note Entry mode]
 * https://musescore.org/en/node/122096
-* 2024.02.15 - https://musescore.org/en/comment/1229334
+* https://musescore.org/en/comment/1229334
+* **PR**: https://github.com/Jojo-Schmitz/MuseScore/pull/323
+* Shortcut + Icon provided: https://github.com/Jojo-Schmitz/MuseScore/pull/330
 
+2024.02.28 - Section break not properly laying out measure numbers
+* https://github.com/Jojo-Schmitz/MuseScore/pull/346
+
+2024.02.29 - Time/Date Mixup for footers
+* https://github.com/Jojo-Schmitz/MuseScore/pull/354
+
+2024.03.04 - Crash on Voice 2-4 expanding into new measure
+* https://github.com/Jojo-Schmitz/MuseScore/pull/364
+
+2024.03.11 - [Interaction] Fix: Playback keeps constraint of borders like while navigating
+* https://github.com/Jojo-Schmitz/MuseScore/pull/377
+* 2024.05.06 - https://github.com/Jojo-Schmitz/MuseScore/pull/467 (Rewinding in horizontal mode)
+
+2024.04.06 - [Tab Layout] Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
+* https://github.com/Jojo-Schmitz/MuseScore/pull/403
+* Closed as not deemed as desirable by guitarists
+
+2024.04.15 - [Emmentaler Font] Fix headless PDF output of treble clef (Shown in eVince etc)
+* https://github.com/Jojo-Schmitz/MuseScore/pull/417
+
+2024.04.16 - [Fix] Pasting repeat barline (probably other things also potentially) 
+* https://github.com/Jojo-Schmitz/MuseScore/pull/421
+
+2024.04.16 - [Enhancement] [Toggle Command] Enable/Disable playback while editing
+* https://github.com/Jojo-Schmitz/MuseScore/pull/423
+
+2024.04.27 - [Enhancement] Note Entry for Mouse Enable/Disable: Save toggle state so icon is correct upon new session
+* https://github.com/Jojo-Schmitz/MuseScore/pull/450
+
+2024.04.30 - MSCZ Mu4 Compatibility Style Fix
+* https://github.com/Jojo-Schmitz/MuseScore/pull/453
+
+2024.05.01 - Include text alignment in line layout (Updated)
+* https://github.com/Jojo-Schmitz/MuseScore/pull/455
+
+2024.05.04 - Remove newlines in status bar (Esp. found in multi-lined fingering texts)
+* https://github.com/Jojo-Schmitz/MuseScore/pull/463
+
+2024.05.12 - Fix #472 - Crash copying tuple cross-staff
+* https://github.com/Jojo-Schmitz/MuseScore/pull/473
+
+2024.05.31 - Fix background export on combined PDF
+* https://github.com/Jojo-Schmitz/MuseScore/pull/495
+
+2024.06.05 - Fix reset of harmony texts during edit/move
+* https://github.com/Jojo-Schmitz/MuseScore/pull/496
+
+2024.07.27 - Update mscoreTab.ttf to include a 64th headless french tab symbol (Haha, wtf)
+* https://github.com/Jojo-Schmitz/MuseScore/pull/548
+
+2024.08.10 - Fix #556: Measure Number offset not updating all systems
+* https://github.com/Jojo-Schmitz/MuseScore/pull/566
+
+2024.08.11 - Import XML - Verify segment to prevent potential crash
+* https://github.com/Jojo-Schmitz/MuseScore/pull/570
+* https://github.com/Jojo-Schmitz/MuseScore/pull/571
+
+2024.08.28 - Enhancement: Remember and restore master volume state between instances of Musescore
+* https://github.com/Jojo-Schmitz/MuseScore/pull/597
+
+2024.08.29 - Enhancement: [Command] Voice cycling within range-selection without need of selection filter
+* https://github.com/Jojo-Schmitz/MuseScore/pull/599
+
+2024.08.31 - [Note Entry] Allow [move to previous chord] to use note-entry voice when score selection is of a different voice
+* https://github.com/Jojo-Schmitz/MuseScore/pull/605
+
+2024.09.01 - [CMD: up/down chord] Traverse as list after range selection (Functions as a chord level selector)
+* https://github.com/Jojo-Schmitz/MuseScore/pull/607
+
+2024.09.02 - [Cmd: Double/Half Duration] Allow to apply to a list selection - equivalent to pressing a duration toggle. Shift also allowed
+* https://github.com/Jojo-Schmitz/MuseScore/pull/609
+
+2024.09.04 - [Cmd: insert/append measure] dialog should have spinbox highlighted by default ready for keyboard entry 
+* https://github.com/Jojo-Schmitz/MuseScore/pull/615
+
+2024.09.12 - Fix: [HBox] undo stack for editDrag
+* https://github.com/Jojo-Schmitz/MuseScore/pull/635
+
+2024.09.12 - Fix #414: Crash when re-applying time signature to parts (out of bounds)
+* https://github.com/Jojo-Schmitz/MuseScore/pull/637
+
+2024.09.17 - [Fix] External font loading problem with text cursor accessing unaccessible textbase
+* https://github.com/Jojo-Schmitz/MuseScore/pull/646
 
 *** 
+
+
 
 # Conversation/Chronology/Issues 
 ## 2024
