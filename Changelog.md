@@ -4,7 +4,7 @@
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606) - **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
 
 [#31](/worldwideweary/MuseScore/issues/31) - **New Command**: Master Command: Toggle visibility of all unprintable/invisible elements  
-[#29](/worldwideweary/MuseScore/issues/29) - **New Command**: Add pitch (A-G) below  
+[#29](/worldwideweary/MuseScore/issues/29) - **Note Entry** - **New Command**: Add pitch (A-G) below  
 [#27](/worldwideweary/MuseScore/issues/27) - **New Command**: Select All Similar in [same system] and [same staff]  
 [#23](/worldwideweary/MuseScore/issues/23) - **Fix**: [Command: Diatonic pitch up/down (Keep degree alterations)] absolutely keep accidentals, regardless of key-signature  
 [#22](/worldwideweary/MuseScore/issues/22) - **Note Entry** - Command: [Add interval] will respect existing alterations of measure.  Additionally, adding an octave interval will make use of any existing courtesy alteration to its base pitch.  
