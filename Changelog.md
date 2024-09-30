@@ -1,5 +1,7 @@
 # Changes
 
+[3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/638) - **New Feature**: Clone measures via new paste clone command 
+
 [#23](/worldwideweary/MuseScore/issues/23) - (**Fix**) Command: Diatonic pitch up/down (Keep degree alterations) absolutely keep accidentals, regardless of key-signature  
 [#22](/worldwideweary/MuseScore/issues/22) - (**Note Entry**) Command: [Add interval] will respect existing alterations of measure.  Additionally, adding an octave interval will make use of any existing courtesy alteration to its base pitch.  
 [#20](/worldwideweary/MuseScore/issues/20) - Increase text line's dash width limit   
