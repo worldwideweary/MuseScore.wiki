@@ -4,6 +4,8 @@
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606) - **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599) - **New Feature**: Command: Voice cycle within range  
 
+
+[New Command](/worldwideweary/MuseScore/pull/40): Shortcut to open Preferences Dialog  
 [Advanced Preference](/worldwideweary/MuseScore/pull/39): **Note Entry** - Allow for fifth upward/sixth downward, instead of fourth upward/fifth downward with [**Commands: Insert Note A-G**]  
 [Advanced Preference](/worldwideweary/MuseScore/pull/38): User may disable vertical note dragging (pitch) with their mouse device  
 [Advanced Preference](/worldwideweary/MuseScore/pull/37): Customizable nudge spacings for (ctrl) + arrow keys  
