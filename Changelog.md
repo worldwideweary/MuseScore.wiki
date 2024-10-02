@@ -1,11 +1,20 @@
 # Changes
 
+
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/638) - **New Feature**: Clone measures via new paste clone command  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606) - **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599) - **New Feature**: Command: Voice cycle within range  
+[3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597) - **Enhancement**: Master Volume will be remembered and restored when starting application
+***
 
 
+[Advanced Preference](/worldwideweary/MuseScore/pull/45): [**Command: Apply current palette element**] will close palettes if enabled. [**Command: Palette Search**] will, as usual, open it again  
+[Command Alteration](/worldwideweary/MuseScore/pull/43): [**Go to previous measure/system**] now effective when input state has no selected ChordRest (default to voice-1 and perform command)  
+[Personal Alteration](/worldwideweary/MuseScore/pull/44): [**Command: Voice 1**] activates _edit mode_ on an element with more than one grip-node   
+[Command Alteration](/worldwideweary/MuseScore/pull/42): [**Voice 1-4**] will now also select that voice's note/rest, if any, in note-entry.  
+...Additionally allow [**Voice 1**] & [**Voice 3**] to act as [**Voice 2**] & [**Voice 4**] if selection is already voice-1 or voice-3  
 [New Command](/worldwideweary/MuseScore/pull/40): Shortcut to open Preferences Dialog  
+[New Command](/worldwideweary/MuseScore/pull/41): [**Go to next/previous staff**] without traversing voices  
 [Advanced Preference](/worldwideweary/MuseScore/pull/39): **Note Entry** - Allow for fifth upward/sixth downward, instead of fourth upward/fifth downward with [**Commands: Insert Note A-G**]  
 [Advanced Preference](/worldwideweary/MuseScore/pull/38): User may disable vertical note dragging (pitch) with their mouse device  
 [Advanced Preference](/worldwideweary/MuseScore/pull/37): Customizable nudge spacings for (ctrl) + arrow keys  
