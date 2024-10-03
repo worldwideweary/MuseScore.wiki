@@ -1,13 +1,20 @@
 # Changes
 
+See links for more information/possible demonstrations
 
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/638) - **New Feature**: Clone measures via new paste clone command  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606) - **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
-[3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599) - **New Feature**: Command: Voice cycle within range  
+[3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599) - **New Feature**: Command: Voice cycle within range - quick filtering!  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597) - **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
 
+[New Behavior(s)](/worldwideweary/MuseScore/pull/50): **Note Entry Mode allows for range-selection** and certain commands. Will be a means to Chord/Rest voice filtering in another feature.  
+[New Behavior](/worldwideweary/MuseScore/pull/49): **Apply: Time Signatures** (palette) will afterwards have a valid ChordRest selected  
+[New Behavior](/worldwideweary/MuseScore/pull/48): **Apply: Barlines** (palette) will apply at end of last measure when cursor has just entered into a new measure from note-entry.  
+[New Behavior](/worldwideweary/MuseScore/pull/47): **An active slur** in note-entry will deactive if user performs a move-style command besides merely left/right.  
+[New Command](/worldwideweary/MuseScore/pull/46): [**Add Pedal**] applies within and without note-entry via command or MIDI sustain pedal. _See PR for more details._  
+[New Behavior](/worldwideweary/MuseScore/pull/46): **Hairpins** à la slurs during note-entry. _See PR for more details_.  
 [Advanced Preference](/worldwideweary/MuseScore/pull/45): [**Command: Apply current palette element**] will close palettes if enabled. [**Command: Palette Search**] will, as usual, open it again  
 [Command Alteration](/worldwideweary/MuseScore/pull/43): [**Go to previous measure/system**] now effective when input state has no selected ChordRest (default to voice-1 and perform command)  
 [Personal Alteration](/worldwideweary/MuseScore/pull/44): [**Command: Voice 1**] activates _edit mode_ on an element with more than one grip-node   
