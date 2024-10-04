@@ -127,9 +127,9 @@ About this time domain here is when 3.6.2 was clamped down/feature freezed
 * Unmerged into 3.6.x
 
 ### 20. SVG honors z-order of staff-lines and includes Staff Type Changes
-2021.02.06 - https://musescore.org/en/node/317084
-2021.02.07 - **PR**: https://github.com/musescore/MuseScore/pull/7443
-Status: Unmerged into 3.x, but brought into "PR #9000" which became "MuseScore Evolution", along with the above unmerged PRs
+* 2021.02.06 - https://musescore.org/en/node/317084
+* 2021.02.07 - **PR**: https://github.com/musescore/MuseScore/pull/7443
+* Status: Unmerged into 3.x, but brought into "PR #9000" which became "MuseScore Evolution", along with the above unmerged PRs
 
 End of "3.x"
 
