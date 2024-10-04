@@ -8,8 +8,18 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597) - **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+Advanced Preferences: Playback Cursor options (Highlight entire measure like .com, move per-beat, and z-order control)
 
-[New Behavior(s)](/worldwideweary/MuseScore/pull/50): **Note Entry Mode allows for range-selection** and certain commands. Will be a means to Chord/Rest voice filtering in another feature.  
+[Playback Cursor](/worldwideweary/MuseScore/pull/56): **Z-Order** (Advanced Preference) can be altered to draw behind all score elements or overlay them  
+[Playback Cursor](/worldwideweary/MuseScore/pull/56): **Personal change** Cursor is slightly thinner. Note entry cursor is slightly more opaque than default 3.6.2  
+[Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by beat** (Advanced Preference) instead of "continually" or per-segment by default  
+[Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by measure** (Advanced Preference) similar to musescore.com during playback  
+
+[Fix](/worldwideweary/MuseScore/pull/54): **Note Entry**: tying while in voice 2-4 could skip to next chordrest, wherever that may be, instead of moving to next next logical input position.  
+[Painting Behavior](/worldwideweary/MuseScore/pull/52): [**grip nodes**] and [**text cursor**] are drawn after score elements are drawn (on top in edit mode)  
+[New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next/prev measure**] will maintain current track if that track contains a chord/rest in next/prev measure  
+[New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next measure**] will take user to the last chord-rest if already in last measure, instead of doing nothing (3.6.2)  
+[New Behavior(s)](/worldwideweary/MuseScore/pull/50): **Note Entry Mode allows for range-selection** and certain commands. Will be a means to Chord/Rest voice filtering in another feature.   
 [New Behavior](/worldwideweary/MuseScore/pull/49): **Apply: Time Signatures** (palette) will afterwards have a valid ChordRest selected  
 [New Behavior](/worldwideweary/MuseScore/pull/48): **Apply: Barlines** (palette) will apply at end of last measure when cursor has just entered into a new measure from note-entry.  
 [New Behavior](/worldwideweary/MuseScore/pull/47): **An active slur** in note-entry will deactive if user performs a move-style command besides merely left/right.  
@@ -36,8 +46,12 @@ See links for more information/possible demonstrations
 [Enhancement](/worldwideweary/MuseScore/issues/18): [**Command: Repeat**] while in **Note Entry** updated - chords separated by rests will also repeat  
 [User Control](/worldwideweary/MuseScore/issues/16): **Advanced Preference** - Control over system bracket height  
 [User Control](/worldwideweary/MuseScore/issues/33): **Advanced Preference** - Control over note-entry octave tendency  
+[Fix](/worldwideweary/MuseScore/issues/9): **Inspector: Textline** inspector no longer clears itself when clicking into the text edit fields for **begin/continue/end**   
 [Enhancement](/worldwideweary/MuseScore/issues/14): Frames no longer require a range selection in order to be inserted from palette  
 [Enhancement](/worldwideweary/MuseScore/issues/13): Select and enter into Edit Mode when inserting a Text Frame from palette automatically  
 [Enhancement](/worldwideweary/MuseScore/issues/11): [**Command: Append measure(s)**] no longer loses previous score selection  
 [Enhancement](/worldwideweary/MuseScore/issues/4): **Playback** - Onscreen Keyboard - Clear initial selection when initializing playback. Restore it at stop  
 [Enhancement](/worldwideweary/MuseScore/issues/3): **Playback** - Clear initial score selection when starting playback, to be restored after stopping
+
+**Crash Fixes**:  
+[Fix](/worldwideweary/MuseScore/pull/53): Slur crash when dragging a segment on a different system after first selecting the previous segment (didn't seem to happen in 3.6.2 but in 3.x later)
