@@ -8,8 +8,10 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597) - **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+[New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)    
+[New Behavior](/worldwideweary/MuseScore/pull/59): **Harmony Texts**: [Ctrl+Enter] will vertically stack a new chord with underline properties to ease achieving a "polychord" look  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Z-Order** (Advanced Preference) can be altered to draw behind all score elements or overlay them  
-[Playback Cursor](/worldwideweary/MuseScore/pull/56): **Personal change** Cursor is slightly thinner. Note-Entry cursor is slightly more opaque than default 3.6.2  
+[Playback Cursor](/worldwideweary/MuseScore/pull/56): **Personal change**: Cursor is slightly thinner. Note-Entry cursor is slightly more opaque than default 3.6.2  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by beat** (Advanced Preference) instead of "continually" or per-segment by default  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by measure** (Advanced Preference) similar to musescore.com during playback  
 
