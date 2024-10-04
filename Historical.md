@@ -84,6 +84,7 @@ Observation: This needed some efficiency gains later applied in [personal]
 
 ### 12. Navigation Commands: Next/Prev Frame, Next/Prev Section, Go to recent playback cursor position
 * 2020.11.14 - **PR**: https://github.com/musescore/MuseScore/pull/6858
+* 2021.02.05 - Manually Merged
 
 ### 13. Glissandos collide with double-digit start fretmarks
 * 2020.10.16 - **PR**: https://github.com/musescore/MuseScore/pull/6680
