@@ -8,6 +8,8 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597) - **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+[Enhancement](/worldwideweary/MuseScore/pull/62): **Hairpins** are appropriately selected when first placing onto score. 4.x looks to be okay here, but not <= 3.6.2  
+[New Behavior](/worldwideweary/MuseScore/pull/61): **Note Entry** (Rhythm Mode): Untoggle augmentation when changing duration. Also autofill tuplets and move forward  
 [New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)    
 [New Behavior](/worldwideweary/MuseScore/pull/59): **Harmony Texts**: [Ctrl+Enter] will vertically stack a new chord with underline properties to ease achieving a "polychord" look  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Z-Order** (Advanced Preference) can be altered to draw behind all score elements or overlay them  
@@ -52,6 +54,7 @@ See links for more information/possible demonstrations
 [Enhancement](/worldwideweary/MuseScore/issues/11): [**Command: Append measure(s)**] no longer loses previous score selection  
 [Enhancement](/worldwideweary/MuseScore/issues/4): **Playback** - Onscreen Keyboard - Clear initial selection when initializing playback. Restore it at stop  
 [Enhancement](/worldwideweary/MuseScore/issues/3): **Playback** - Clear initial score selection when starting playback, to be restored after stopping
+
 
 **Crash Fixes**:  
 [Fix](/worldwideweary/MuseScore/pull/53): Slur crash when dragging a segment on a different system after first selecting the previous segment (didn't seem to happen in 3.6.2 but in 3.x later)
