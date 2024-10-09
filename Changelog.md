@@ -9,6 +9,7 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+[New Behavior](/worldwideweary/MuseScore/pull/68): **Copy/Paste**: Tempo texts can be copied/pasted in bulk via list-selection (vis. copying Harmony texts)  
 [New Behavior](/worldwideweary/MuseScore/pull/67): **Backspace** will delete entire chords, and back-track through rests to previous chord   
 [Enhancement](/worldwideweary/MuseScore/pull/62): **Hairpins** are appropriately selected when first placing onto score. 4.x looks to be okay here, but not <= 3.6.2  
 [New Behavior](/worldwideweary/MuseScore/pull/61): **Note Entry** (Rhythm Mode): Untoggle augmentation when changing duration. Also autofill tuplets and move forward  
