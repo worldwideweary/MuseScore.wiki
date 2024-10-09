@@ -2,12 +2,14 @@
 
 See links for more information/possible demonstrations
 
-[3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/638) - **New Feature**: Clone measures via new paste clone command  
-[3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606) - **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
-[3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599) - **New Feature**: Command: Voice cycle within range - quick filtering!  
-[3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597) - **Enhancement**: Master Volume will be remembered and restored when starting application
+[3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/638): **New Feature**: Clone measures via new paste clone command  
+[3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606): **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
+[3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599): **New Feature**: Command: Voice cycle within range - quick filtering!  
+    ◦◦◦ [Voice cycle](/worldwideweary/MuseScore/pull/66): **Updates** and demonstrations  
+[3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+[New Behavior](/worldwideweary/MuseScore/pull/67): **Backspace** will delete entire chords, and back-track through rests to previous chord   
 [Enhancement](/worldwideweary/MuseScore/pull/62): **Hairpins** are appropriately selected when first placing onto score. 4.x looks to be okay here, but not <= 3.6.2  
 [New Behavior](/worldwideweary/MuseScore/pull/61): **Note Entry** (Rhythm Mode): Untoggle augmentation when changing duration. Also autofill tuplets and move forward  
 [New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)    
