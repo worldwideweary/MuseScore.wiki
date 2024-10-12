@@ -9,12 +9,16 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+[Note Entry](/worldwideweary/MuseScore/pull/71): **Apply Palette: Clef**: will be placed behind note-entry cursor rather than score selection, streamlining the note entry process    
+[Note Entry](/worldwideweary/MuseScore/pull/70): **Voice-2**: Advanced Preference option to force voice-2 under voice-1 during note-entry  
+[Note Entry](/worldwideweary/MuseScore/pull/70): **Command: Reset input octave to default**: demands next entry to be within initi state for octal placement. [**Cycle voice filter**] will trigger this if no range-selection is active within note-entry mode.  
+[Enhancement](/worldwideweary/MuseScore/pull/69): **Empty Images**: via "Add Image" shortcut - acts as an aleatoric box (frames + background color)  
 [New Behavior](/worldwideweary/MuseScore/pull/68): **Copy/Paste**: Tempo texts can be copied/pasted in bulk via list-selection (vis. copying Harmony texts)  
-[New Behavior](/worldwideweary/MuseScore/pull/67): **Backspace** will delete entire chords, and back-track through rests to previous chord   
+[New Behavior](/worldwideweary/MuseScore/pull/67): **Note Entry: Backspace** will delete entire chords, and back-track through rests to previous chord   
 [Enhancement](/worldwideweary/MuseScore/pull/62): **Hairpins** are appropriately selected when first placing onto score. 4.x looks to be okay here, but not <= 3.6.2  
-[New Behavior](/worldwideweary/MuseScore/pull/61): **Note Entry** (Rhythm Mode): Untoggle augmentation when changing duration. Also autofill tuplets and move forward  
+[New Behavior](/worldwideweary/MuseScore/pull/61): **Note Entry** (_Rhythm Mode_): Untoggle augmentation when changing duration. Also autofill tuplets and move forward  
 [New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)    
-[New Behavior](/worldwideweary/MuseScore/pull/59): **Harmony Texts**: [Ctrl+Enter] will vertically stack a new chord with underline properties to ease achieving a "polychord" look  
+[New Behavior](/worldwideweary/MuseScore/pull/59): **Harmony Texts**: [_Ctrl+Enter_] will vertically stack a new chord with underline properties to ease achieving a "polychord" look  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Z-Order** (Advanced Preference) can be altered to draw behind all score elements or overlay them  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Personal change**: Cursor is slightly thinner. Note-Entry cursor is slightly more opaque than default 3.6.2  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by beat** (Advanced Preference) instead of "continually" or per-segment by default  
