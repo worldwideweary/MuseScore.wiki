@@ -9,6 +9,8 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+[Enhancement](/worldwideweary/MuseScore/pull/73): **Command: Open Measure Properties Dialogue** and set default focus on measure offset  
+[Enhancement](/worldwideweary/MuseScore/pull/72): **Play Panel**: Auto-focus onto Master Volume when activating/showing panel  
 [Note Entry](/worldwideweary/MuseScore/pull/71): **Apply Palette: Clef**: will be placed behind note-entry cursor rather than score selection, streamlining the note entry process    
 [Note Entry](/worldwideweary/MuseScore/pull/70): **Voice-2**: Advanced Preference option to force voice-2 under voice-1 during note-entry  
 [Note Entry](/worldwideweary/MuseScore/pull/70): **Command: Reset input octave to default**: demands next entry to be within initi state for octal placement. [**Cycle voice filter**] will trigger this if no range-selection is active within note-entry mode.  
