@@ -9,11 +9,14 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+[New Behavior](/worldwideweary/MuseScore/pull/76): **Change default behavior**: Always move entire chord in [_edit mode with horizontal arrows_] instead of only when chord has one notehead    
+[New Behavior](/worldwideweary/MuseScore/pull/75): **Command: Increase/Decrease Active Duration** Now also *applies* when 1) not in note-entry (same as double/half) and also 2) in note-entry *with an active range-selection*, making a stronger viable alternative to the Double/Half command pair  
+[New Behavior](/worldwideweary/MuseScore/pull/74): **Playback Cursor Positioning** - Advanced preferences to bring cursor to stop position automatically, or reset to original position. Also allow note-entry command to bring score selection to playback cursor when stopping playback  
 [Enhancement](/worldwideweary/MuseScore/pull/73): **Command: Open Measure Properties Dialogue** and set default focus on measure offset  
 [Enhancement](/worldwideweary/MuseScore/pull/72): **Play Panel**: Auto-focus onto Master Volume when activating/showing panel  
 [Note Entry](/worldwideweary/MuseScore/pull/71): **Apply Palette: Clef**: will be placed behind note-entry cursor rather than score selection, streamlining the note entry process    
 [Note Entry](/worldwideweary/MuseScore/pull/70): **Voice-2**: Advanced Preference option to force voice-2 under voice-1 during note-entry  
-[Note Entry](/worldwideweary/MuseScore/pull/70): **Command: Reset input octave to default**: demands next entry to be within initi state for octal placement. [**Cycle voice filter**] will trigger this if no range-selection is active within note-entry mode.  
+[Note Entry](/worldwideweary/MuseScore/pull/70): **Command: Reset input octave to default**: demands next entry to be within initial state for octal placement. [**Cycle voice filter**] will trigger this if no range-selection is active within note-entry mode.  
 [Enhancement](/worldwideweary/MuseScore/pull/69): **Empty Images**: via "Add Image" shortcut - acts as an aleatoric box (frames + background color)  
 [New Behavior](/worldwideweary/MuseScore/pull/68): **Copy/Paste**: Tempo texts can be copied/pasted in bulk via list-selection (vis. copying Harmony texts)  
 [New Behavior](/worldwideweary/MuseScore/pull/67): **Note Entry: Backspace** will delete entire chords, and back-track through rests to previous chord   
