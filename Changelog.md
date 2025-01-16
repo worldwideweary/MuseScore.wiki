@@ -3,12 +3,18 @@
 See links for more information/possible demonstrations
 
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/638): **New Feature**: Clone measures via new paste clone command  
+* **[Updated](/worldwideweary/MuseScore/pull/82)**: Clone entire score, including frames before & after music notation   
+
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606): **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599): **New Feature**: Command: Voice cycle within range - quick filtering!  
     ◦◦◦ [Voice cycle](/worldwideweary/MuseScore/pull/66): **Updates** and demonstrations  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+
+[New Behavior](/worldwideweary/MuseScore/pull/81): **Save As**: If suffix non-existent during save dialog, default to compressed .MSCZ format instead of error message.  
+[New Optional Behavior](/worldwideweary/MuseScore/pull/80): **Lasso** - Don't require shift-key to begin lasso dragging, at the expense of no score-dragging  
+[Fix](/worldwideweary/MuseScore/pull/79): **Piano Roll Editor**: Make "Change Playback Length" default view (like in 3.6.2)  
 [New Behavior](/worldwideweary/MuseScore/pull/76): **Change default behavior**: Always move entire chord in [_edit mode with horizontal arrows_] instead of only when chord has one notehead    
 [New Behavior](/worldwideweary/MuseScore/pull/75): **Command: Increase/Decrease Active Duration** Now also *applies* when 1) not in note-entry (same as double/half) and also 2) in note-entry *with an active range-selection*, making a stronger viable alternative to the Double/Half command pair  
 [New Behavior](/worldwideweary/MuseScore/pull/74): **Playback Cursor Positioning** - Advanced preferences to bring cursor to stop position automatically, or reset to original position. Also allow note-entry command to bring score selection to playback cursor when stopping playback  
