@@ -3,15 +3,15 @@
 See links for more information/possible demonstrations
 
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/638): **New Feature**: Clone measures via new paste clone command  
-* **[Updated](/worldwideweary/MuseScore/pull/82)**: Clone entire score, including frames before & after music notation   
+* **[Updated](/worldwideweary/MuseScore/pull/82)**: Clone an entire score (including before & after frames)   
 
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/issues/606): **New Feature**: Commands: [Up/Down Chord] will now convert a range selection to a list-selection and function as a "Chord level selector".  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/599): **New Feature**: Command: Voice cycle within range - quick filtering!  
     ◦◦◦ [Voice cycle](/worldwideweary/MuseScore/pull/66): **Updates** and demonstrations  
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
-
-
+[New Behavior](/worldwideweary/MuseScore/pull/86): **Command: Add Pitch**: Can be applied en masse upon a range/list selection  
+[New Behavior](/worldwideweary/MuseScore/pull/85): **String Text**: Effectively enforce string number upon linked tablature  
 [New Behavior](/worldwideweary/MuseScore/pull/81): **Save As**: If suffix non-existent during save dialog, default to compressed .MSCZ format instead of error message.  
 [New Optional Behavior](/worldwideweary/MuseScore/pull/80): **Lasso** - Don't require shift-key to begin lasso dragging, at the expense of no score-dragging  
 [Fix](/worldwideweary/MuseScore/pull/79): **Piano Roll Editor**: Make "Change Playback Length" default view (like in 3.6.2)  
@@ -23,7 +23,7 @@ See links for more information/possible demonstrations
 [Note Entry](/worldwideweary/MuseScore/pull/71): **Apply Palette: Clef**: will be placed behind note-entry cursor rather than score selection, streamlining the note entry process    
 [Note Entry](/worldwideweary/MuseScore/pull/70): **Voice-2**: Advanced Preference option to force voice-2 under voice-1 during note-entry  
 [Note Entry](/worldwideweary/MuseScore/pull/70): **Command: Reset input octave to default**: demands next entry to be within initial state for octal placement. [**Cycle voice filter**] will trigger this if no range-selection is active within note-entry mode.  
-[Enhancement](/worldwideweary/MuseScore/pull/69): **Empty Images**: via "Add Image" shortcut - acts as an aleatoric box (frames + background color)  
+[Enhancement](/worldwideweary/MuseScore/pull/69): **Empty Images**: via "Add Image" shortcut - acts as a visual-only aleatoric box (frames + background color)  
 [New Behavior](/worldwideweary/MuseScore/pull/68): **Copy/Paste**: Tempo texts can be copied/pasted in bulk via list-selection (vis. copying Harmony texts)  
 [New Behavior](/worldwideweary/MuseScore/pull/67): **Note Entry: Backspace** will delete entire chords, and back-track through rests to previous chord   
 [Enhancement](/worldwideweary/MuseScore/pull/62): **Hairpins** are appropriately selected when first placing onto score. 4.x looks to be okay here, but not <= 3.6.2  
