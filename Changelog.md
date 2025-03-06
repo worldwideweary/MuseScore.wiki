@@ -20,7 +20,6 @@ See links for more information/possible demonstrations
 [New Behavior](/worldwideweary/MuseScore/pull/85): **String Text**: Effectively enforce string number upon linked tablature  
 [New Behavior](/worldwideweary/MuseScore/pull/81): **Save As**: If suffix non-existent during save dialog, default to compressed .MSCZ format instead of error message.  
 [New Optional Behavior](/worldwideweary/MuseScore/pull/80): **Lasso** - Don't require shift-key to begin lasso dragging, at the expense of no score-dragging  
-[Fix](/worldwideweary/MuseScore/pull/79): **Piano Roll Editor**: Make "Change Playback Length" default view (like in 3.6.2)  
 [New Behavior](/worldwideweary/MuseScore/pull/76): **Change default behavior**: Always move entire chord in [_edit mode with horizontal arrows_] instead of only when chord has one notehead    
 [New Behavior](/worldwideweary/MuseScore/pull/75): **Command: Increase/Decrease Active Duration** Now also *applies* when 1) not in note-entry (same as double/half) and also 2) in note-entry *with an active range-selection*, making a stronger viable alternative to the Double/Half command pair  
 [New Behavior](/worldwideweary/MuseScore/pull/74): **Playback Cursor Positioning** - Advanced preferences to bring cursor to stop position automatically, or reset to original position. Also allow note-entry command to bring score selection to playback cursor when stopping playback  
@@ -41,7 +40,7 @@ See links for more information/possible demonstrations
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by beat** (Advanced Preference) instead of "continually" or per-segment by default  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by measure** (Advanced Preference) similar to musescore.com during playback  
 
-[Fix](/worldwideweary/MuseScore/pull/54): **Note Entry**: tying while in voice 2-4 could skip to next chordrest, wherever that may be, instead of moving to next next logical input position.  
+
 [Painting Behavior](/worldwideweary/MuseScore/pull/52): [**grip nodes**] and [**text cursor**] are drawn after score elements are drawn (on top in edit mode)  
 [New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next/prev measure**] will maintain current track if that track contains a chord/rest in next/prev measure  
 [New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next measure**] will take user to the last chord-rest if already in last measure, instead of doing nothing (3.6.2)  
@@ -65,20 +64,25 @@ See links for more information/possible demonstrations
 [New Command](/worldwideweary/MuseScore/issues/29): **Note Entry** - Add pitch (A-G) below  
 [New Command](/worldwideweary/MuseScore/issues/35): **Note Entry** - Octave Shift (Quick mode for note entry: only use explicit alterations)  
 [New Command](/worldwideweary/MuseScore/issues/27): Select All Similar in [same system] and [same staff]  
-[Fix](/worldwideweary/MuseScore/issues/23): **Command** - Diatonic pitch up/down (Keep degree alterations)] absolutely keep accidentals, regardless of key-signature  
 [Note Entry Behavior](/worldwideweary/MuseScore/issues/22): [**Command: Add interval**] will respect existing alterations of measure.  
 ...Additionally (_Personal preference_) , adding an octave interval will apply an existing courtesy alteration if one exists on its base pitch  
 [User Control](/worldwideweary/MuseScore/issues/20):  Increase text line's dash width limit  
 [Enhancement](/worldwideweary/MuseScore/issues/18): [**Command: Repeat**] while in **Note Entry** updated - chords separated by rests will also repeat  
 [User Control](/worldwideweary/MuseScore/issues/16): **Advanced Preference** - Control over system bracket height  
 [User Control](/worldwideweary/MuseScore/issues/33): **Advanced Preference** - Control over note-entry octave tendency  
-[Fix](/worldwideweary/MuseScore/issues/9): **Inspector: Textline** inspector no longer clears itself when clicking into the text edit fields for **begin/continue/end**   
 [Enhancement](/worldwideweary/MuseScore/issues/14): Frames no longer require a range selection in order to be inserted from palette  
 [Enhancement](/worldwideweary/MuseScore/issues/13): Select and enter into Edit Mode when inserting a Text Frame from palette automatically  
 [Enhancement](/worldwideweary/MuseScore/issues/11): [**Command: Append measure(s)**] no longer loses previous score selection  
 [Enhancement](/worldwideweary/MuseScore/issues/4): **Playback** - Onscreen Keyboard - Clear initial selection when initializing playback. Restore it at stop  
 [Enhancement](/worldwideweary/MuseScore/issues/3): **Playback** - Clear initial score selection when starting playback, to be restored after stopping
 
+
+[Fix](/worldwideweary/MuseScore/pull/79): **Piano Roll Editor**: Make "Change Playback Length" default view (like in 3.6.2)  
+[Fix](/worldwideweary/MuseScore/pull/54): **Note Entry**: Tying while in voice 2-4 could skip to next chord/rest, wherever that may be, instead of moving to the next logical input position.  
+[Fix](/worldwideweary/MuseScore/issues/23): **Command**: Diatonic pitch up/down (Keep degree alterations) absolutely keeps accidentals, regardless of key-signature  
+[Fix](/worldwideweary/MuseScore/issues/9): **Inspector: Textline** inspector no longer clears itself when clicking into the text edit fields for **begin/continue/end**   
+[Fix](/worldwideweary/MuseScore/pull/94): **Playback**: Seeking due to move-functions is more stable (No visual jitter)  
+[Fix](/worldwideweary/MuseScore/pull/94): **Playback**: Highlighted notes no longer occasionally linger/hang when user navigates during playback  
 
 **Crash Fixes**:  
 [Fix](/worldwideweary/MuseScore/pull/53): Slur crash when dragging a segment on a different system after first selecting the previous segment (didn't seem to happen in 3.6.2 but in 3.x later)
