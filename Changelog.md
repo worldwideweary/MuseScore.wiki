@@ -84,10 +84,11 @@ See links for more information/possible demonstrations
 
 [Personal Behavior](/worldwideweary/MuseScore/pull/95): **Layout breaks**: Only apply to end of range-selection, not before also  
 
+[Layout](/worldwideweary/MuseScore/pull/107): **Braces/Brackets**: Layout outside of margins instead of inside (viz. MS4)  
 [Enhancement](/worldwideweary/MuseScore/pull/104): **Grips**: Allow navigating through grip-nodes via 1-4 numerics instead of only tabbing  
-
+[Enhancement](/worldwideweary/MuseScore/pull/102): **Text Lines**: Allow texts to receive separate color from line via Element Color.  
 [Fix](/worldwideweary/MuseScore/pull/105): **Layout - Arpeggios**: When cross-staffing via Ctrl+Down, keep appropriate layout  
-[Fix](/worldwideweary/MuseScore/pull/101): **Status Bar: Show characters:**: More glyphs show normally when reading from text-base  
+[Fix](/worldwideweary/MuseScore/pull/101): **Status Bar: Show characters**: More glyphs show normally when reading from text-base  
 [Fix](/worldwideweary/MuseScore/pull/79): **Piano Roll Editor**: Make "Change Playback Length" default view (like in 3.6.2)  
 [Fix](/worldwideweary/MuseScore/pull/54): **Note Entry**: Tying while in voice 2-4 could skip to next chord/rest, wherever that may be, instead of moving to the next logical input position.  
 [Fix](/worldwideweary/MuseScore/issues/23): **Command**: Diatonic pitch up/down (Keep degree alterations) absolutely keeps accidentals, regardless of key-signature  
