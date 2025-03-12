@@ -15,6 +15,7 @@ See links for more information/possible demonstrations
 [Advanced Preference](/worldwideweary/MuseScore/pull/89): **Allow highlighting rests, lyrics, and more**: similar to highlighting noteheads while in Playback state  
 [New Behavior](/worldwideweary/MuseScore/pull/87): **Timeline Change**: Allow navigating to rehearsal marks during playback state  
 [New Behavior](/worldwideweary/MuseScore/pull/87): **Timeline Change**: Provide option to compress layout of rehearsal marks to be contiguous horizontally for easy navigation  
+[New Command](/worldwideweary/MuseScore/pull/110): **Select previous slur from position**: Select nearest slur behind current selection/note-entry position  
 [New Command](/worldwideweary/MuseScore/pull/90): **Next/Prev Rehearsal Mark**: Two sets of commands for playback state and regular navigation, like with next/prev measure  
 [New Behavior](/worldwideweary/MuseScore/pull/92): **Command: Next/Prev System**: Allows to move through frames  
 [New Behavior](/worldwideweary/MuseScore/pull/86): **Command: Add Pitch**: Can be applied en masse upon a range/list selection  
