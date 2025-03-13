@@ -84,7 +84,7 @@ See links for more information/possible demonstrations
 [Enhancement](/worldwideweary/MuseScore/issues/3): **Playback** - Clear initial score selection when starting playback, to be restored after stopping
 
 [Personal Behavior](/worldwideweary/MuseScore/pull/95): **Layout breaks**: Only apply to end of range-selection, not before also  
-
+[Layout ](/worldwideweary/MuseScore/pull/111): **Visibility**: accidental of note will toggle visibility when its notehead's visibility is toggled  
 [Layout](/worldwideweary/MuseScore/pull/107): **Braces/Brackets**: Layout outside of margins instead of inside (viz. MS4)  
 [Enhancement](/worldwideweary/MuseScore/pull/104): **Grips**: Allow navigating through grip-nodes via 1-4 numerics instead of only tabbing  
 [Enhancement](/worldwideweary/MuseScore/pull/102): **Text Lines**: Allow texts to receive separate color from line via Element Color.  
@@ -99,3 +99,8 @@ See links for more information/possible demonstrations
 
 **Crash Fixes**:  
 [Fix](/worldwideweary/MuseScore/pull/53): Slur crash when dragging a segment on a different system after first selecting the previous segment (didn't seem to happen in 3.6.2 but in 3.x later)
+
+
+TODO: Update text here to reflect changes of 112
+[VARIOUS](/worldwideweary/MuseScore/pull/112):
+[New Command](/worldwideweary/MuseScore/pull/112): **Select next/previous beat (+ add to range commands)**:
