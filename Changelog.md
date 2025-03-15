@@ -15,8 +15,6 @@ See links for more information/possible demonstrations
 [Advanced Preference](/worldwideweary/MuseScore/pull/89): **Allow highlighting rests, lyrics, and more**: similar to highlighting noteheads while in Playback state  
 [New Behavior](/worldwideweary/MuseScore/pull/87): **Timeline Change**: Allow navigating to rehearsal marks during playback state  
 [New Behavior](/worldwideweary/MuseScore/pull/87): **Timeline Change**: Provide option to compress layout of rehearsal marks to be contiguous horizontally for easy navigation  
-[New Command](/worldwideweary/MuseScore/pull/110): **Select previous slur from position**: Select nearest slur behind current selection/note-entry position  
-[New Command](/worldwideweary/MuseScore/pull/90): **Next/Prev Rehearsal Mark**: Two sets of commands for playback state and regular navigation, like with next/prev measure  
 [New Behavior](/worldwideweary/MuseScore/pull/92): **Command: Next/Prev System**: Allows to move through frames  
 [New Behavior](/worldwideweary/MuseScore/pull/86): **Command: Add Pitch**: Can be applied en masse upon a range/list selection  
 [New Behavior](/worldwideweary/MuseScore/pull/85): **String Text**: Effectively enforce string number upon linked tablature  
@@ -25,15 +23,15 @@ See links for more information/possible demonstrations
 [New Behavior](/worldwideweary/MuseScore/pull/76): **Change default behavior**: Always move entire chord in [_edit mode with horizontal arrows_] instead of only when chord has one notehead    
 [New Behavior](/worldwideweary/MuseScore/pull/75): **Command: Increase/Decrease Active Duration** Now also *applies* when 1) not in note-entry (same as double/half) and also 2) in note-entry *with an active range-selection*, making a stronger viable alternative to the Double/Half command pair  
 [New Behavior](/worldwideweary/MuseScore/pull/74): **Playback Cursor Positioning** - Advanced preferences to bring cursor to stop position automatically, or reset to original position. Also allow note-entry command to bring score selection to playback cursor when stopping playback  
-[Enhancement](/worldwideweary/MuseScore/pull/73): **Command: Open Measure Properties Dialogue** and set default focus on measure offset  
-[Enhancement](/worldwideweary/MuseScore/pull/72): **Play Panel**: Auto-focus onto Master Volume when activating/showing panel  
 [Note Entry](/worldwideweary/MuseScore/pull/71): **Apply Palette: Clef**: will be placed behind note-entry cursor rather than score selection, streamlining the note entry process    
 [Note Entry](/worldwideweary/MuseScore/pull/70): **Voice-2**: Advanced Preference option to force voice-2 under voice-1 during note-entry  
 [Note Entry](/worldwideweary/MuseScore/pull/70): **Command: Reset input octave to default**: demands next entry to be within initial state for octal placement. [**Cycle voice filter**] will trigger this if no range-selection is active within note-entry mode.  
+[Enhancement](/worldwideweary/MuseScore/pull/73): **Command: Open Measure Properties Dialogue** and set default focus on measure offset  
+[Enhancement](/worldwideweary/MuseScore/pull/72): **Play Panel**: Auto-focus onto Master Volume when activating/showing panel  
 [Enhancement](/worldwideweary/MuseScore/pull/69): **Empty Images**: via "Add Image" shortcut - acts as a visual-only aleatoric box (frames + background color)  
+[Enhancement](/worldwideweary/MuseScore/pull/62): **Hairpins** are appropriately selected when first placing onto score. 4.x looks to be okay here, but not <= 3.6.2  
 [New Behavior](/worldwideweary/MuseScore/pull/68): **Copy/Paste**: Tempo texts can be copied/pasted in bulk via list-selection (vis. copying Harmony texts)  
 [New Behavior](/worldwideweary/MuseScore/pull/67): **Note Entry: Backspace** will delete entire chords, and back-track through rests to previous chord   
-[Enhancement](/worldwideweary/MuseScore/pull/62): **Hairpins** are appropriately selected when first placing onto score. 4.x looks to be okay here, but not <= 3.6.2  
 [New Behavior](/worldwideweary/MuseScore/pull/61): **Note Entry** (_Rhythm Mode_): Untoggle augmentation when changing duration. Also autofill tuplets and move forward  
 [New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)    
 [New Behavior](/worldwideweary/MuseScore/pull/59): **Harmony Texts**: [_Ctrl+Enter_] will vertically stack a new chord with underline properties to ease achieving a "polychord" look  
@@ -55,26 +53,30 @@ See links for more information/possible demonstrations
 [New Behavior](/worldwideweary/MuseScore/pull/49): **Apply: Time Signatures** (palette) will afterwards have a valid ChordRest selected  
 [New Behavior](/worldwideweary/MuseScore/pull/48): **Apply: Barlines** (palette) will apply at end of last measure when cursor has just entered into a new measure from note-entry.  
 [New Behavior](/worldwideweary/MuseScore/pull/47): **An active slur** in note-entry will deactive if user performs a move-style command besides merely left/right.  
-[New Command](/worldwideweary/MuseScore/pull/46): [**Add Pedal**] applies within and without note-entry via command or MIDI sustain pedal. _See PR for more details._  
 [New Behavior](/worldwideweary/MuseScore/pull/46): **Hairpins** à la slurs during note-entry. _See PR for more details_.  
 [Advanced Preference](/worldwideweary/MuseScore/pull/45): [**Command: Apply current palette element**] will close palettes if enabled. [**Command: Palette Search**] will, as usual, open it again  
 [Command Alteration](/worldwideweary/MuseScore/pull/43): [**Go to previous measure/system**] now effective when input state has no selected ChordRest (default to voice-1 and perform command)  
-[Personal Alteration](/worldwideweary/MuseScore/pull/44): [**Command: Voice 1**] activates _edit mode_ on an element with more than one grip-node   
+[Command Alteration](/worldwideweary/MuseScore/pull/44): [**Command: Voice 1**] activates _edit mode_ on an element with more than one grip-node  
 [Command Alteration](/worldwideweary/MuseScore/pull/42): [**Voice 1-4**] will now also select that voice's note/rest, if any, in note-entry.  
 ...Additionally allow [**Voice 1**] & [**Voice 3**] to act as [**Voice 2**] & [**Voice 4**] if selection is already voice-1 or voice-3  
-[New Command](/worldwideweary/MuseScore/pull/40): Shortcut to open Preferences Dialog  
-[New Command](/worldwideweary/MuseScore/pull/41): [**Go to next/previous staff**] without traversing voices  
 [Advanced Preference](/worldwideweary/MuseScore/pull/39): **Note Entry** - Allow for fifth upward/sixth downward, instead of fourth upward/fifth downward with [**Commands: Insert Note A-G**]  
 [Advanced Preference](/worldwideweary/MuseScore/pull/38): User may disable vertical note dragging (pitch) with their mouse device  
 [Advanced Preference](/worldwideweary/MuseScore/pull/37): Customizable nudge spacings for (ctrl) + arrow keys  
+
+[New Command](/worldwideweary/MuseScore/pull/110): **Select previous slur from position**: Select nearest slur behind current selection/note-entry position  
+[New Command](/worldwideweary/MuseScore/pull/90): **Next/Prev Rehearsal Mark**: Two sets of commands for playback state and regular navigation, like with next/prev measure  
+[New Command](/worldwideweary/MuseScore/pull/46): [**Add Pedal**] applies within and without note-entry via command or MIDI sustain pedal. _See PR for more details._  
+[New Command](/worldwideweary/MuseScore/pull/114): [**Convert Range Selection to List Selection**]. [**Alternatively: Cycle through elements**] such as stem/accidental/beam/flag  
+[New Command](/worldwideweary/MuseScore/pull/40): Shortcut to open Preferences Dialog  
+[New Command](/worldwideweary/MuseScore/pull/41): [**Go to next/previous staff**] without traversing voices  
 [New Command](/worldwideweary/MuseScore/issues/31): Master Command - Toggle visibility of all unprintable/invisible elements  
 [New Command](/worldwideweary/MuseScore/issues/29): **Note Entry** - Add pitch (A-G) below  
 [New Command](/worldwideweary/MuseScore/issues/35): **Note Entry** - Octave Shift (Quick mode for note entry: only use explicit alterations)  
 [New Command](/worldwideweary/MuseScore/issues/27): Select All Similar in [same system] and [same staff]  
 [Note Entry Behavior](/worldwideweary/MuseScore/issues/22): [**Command: Add interval**] will respect existing alterations of measure.  
 ...Additionally (_Personal preference_) , adding an octave interval will apply an existing courtesy alteration if one exists on its base pitch  
-[User Control](/worldwideweary/MuseScore/issues/20):  Increase text line's dash width limit  
 [Enhancement](/worldwideweary/MuseScore/issues/18): [**Command: Repeat**] while in **Note Entry** updated - chords separated by rests will also repeat  
+[User Control](/worldwideweary/MuseScore/issues/20):  Increase text line's dash width limit  
 [User Control](/worldwideweary/MuseScore/issues/16): **Advanced Preference** - Control over system bracket height  
 [User Control](/worldwideweary/MuseScore/issues/33): **Advanced Preference** - Control over note-entry octave tendency  
 [Enhancement](/worldwideweary/MuseScore/issues/14): Frames no longer require a range selection in order to be inserted from palette  
