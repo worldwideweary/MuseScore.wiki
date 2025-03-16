@@ -43,6 +43,12 @@ See links for more information/possible demonstrations
 [Engraving](/worldwideweary/MuseScore/pull/97): **Score Layout: Slurs**: Extension between systems will span to end of barline like 3.6.2 (was altered somewhere later on)  
 [Engraving](/worldwideweary/MuseScore/pull/96): **Score Layout: Staccatos**: Closer to beam-side  
 
+## Color Options
+[Color Option](/worldwideweary/MuseScore/pull/117): **Invisible Elements** color control    
+[Enhancement](/worldwideweary/MuseScore/pull/117): **Advanced Preference: Fade-out Scoreview** when score doesn't have focus, giving an immediate sense of focus elsewhere to the user as an option
+
+
+
 
 [Painting Behavior](/worldwideweary/MuseScore/pull/52): [**grip nodes**] and [**text cursor**] are drawn after score elements are drawn (on top in edit mode)  
 [New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next/prev measure**] will maintain current track if that track contains a chord/rest in next/prev measure  
