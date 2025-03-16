@@ -45,7 +45,7 @@ See links for more information/possible demonstrations
 
 ## Color Options
 [Color Option](/worldwideweary/MuseScore/pull/117): **Invisible Elements** color control    
-[Enhancement](/worldwideweary/MuseScore/pull/117): **Advanced Preference: Fade-out Scoreview** when score doesn't have focus, giving an immediate sense of focus elsewhere to the user as an option
+[Enhancement](/worldwideweary/MuseScore/pull/117): **Advanced Preference: Fade-out Scoreview** color overlay when score/program is unfocused
 
 
 
@@ -82,6 +82,7 @@ See links for more information/possible demonstrations
 [New Command](/worldwideweary/MuseScore/issues/27): Select All Similar in [same system] and [same staff]  
 [Note Entry Behavior](/worldwideweary/MuseScore/issues/22): [**Command: Add interval**] will respect existing alterations of measure.  
 ...Additionally (_Personal preference_) , adding an octave interval will apply an existing courtesy alteration if one exists on its base pitch  
+[Note Entry Behavior](/worldwideweary/MuseScore/issues/113): [**Command: Add interval**] if entry-position is on a rest, a new chord will be made with a pitched note based on the interval from the previous chord (may be of help in heavy ledger-line domains)
 
 [User Control](/worldwideweary/MuseScore/issues/20):  Increase text line's dash width limit  
 [User Control](/worldwideweary/MuseScore/issues/16): **Advanced Preference** - Control over system bracket height  
