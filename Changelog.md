@@ -42,12 +42,14 @@ See links for more information/possible demonstrations
 [Engraving](/worldwideweary/MuseScore/pull/99): **Score Layout: Slurs**: Personal changes  
 [Engraving](/worldwideweary/MuseScore/pull/97): **Score Layout: Slurs**: Extension between systems will span to end of barline like 3.6.2 (was altered somewhere later on)  
 [Engraving](/worldwideweary/MuseScore/pull/96): **Score Layout: Staccatos**: Closer to beam-side  
+[Engraving](/worldwideweary/MuseScore/pull/120): **Score Layout: Noteheads**: Behind Staff and Behind Ledger Lines as options (for coloring purposes)
 
-## Color Options
+### Color Options
+[Color Option](/worldwideweary/MuseScore/pull/118): **Override Colors**: alter many default coloring options without touching score properties  
 [Color Option](/worldwideweary/MuseScore/pull/117): **Invisible Elements** color control    
-[Enhancement](/worldwideweary/MuseScore/pull/117): **Advanced Preference: Fade-out Scoreview** color overlay when score/program is unfocused
-
-
+[Enhancement](/worldwideweary/MuseScore/pull/117): **Advanced Preference: Fade-out Scoreview** color overlay when score/program is unfocused  
+[Enhancement](/worldwideweary/MuseScore/pull/119): **Mouse Hover Highlighting**: color is user-defined + hovering updates the accessibility toolbar  
+###  _____
 
 
 [Painting Behavior](/worldwideweary/MuseScore/pull/52): [**grip nodes**] and [**text cursor**] are drawn after score elements are drawn (on top in edit mode)  
