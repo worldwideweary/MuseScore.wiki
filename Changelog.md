@@ -40,9 +40,11 @@ See links for more information/possible demonstrations
 
 [Engraving](/worldwideweary/MuseScore/pull/100): **Score Layout: Ties**: Personal changes  
 [Engraving](/worldwideweary/MuseScore/pull/99): **Score Layout: Slurs**: Personal changes  
-[Engraving](/worldwideweary/MuseScore/pull/97): **Score Layout: Slurs**: Extension between systems will span to end of barline like 3.6.2 (was altered somewhere later on)  
+[Engraving](/worldwideweary/MuseScore/pull/97): **Score Layout: Slurs**: Extension between systems will span to end of last barline like 3.6.2  
 [Engraving](/worldwideweary/MuseScore/pull/96): **Score Layout: Staccatos**: Closer to beam-side  
-[Engraving](/worldwideweary/MuseScore/pull/120): **Score Layout: Noteheads**: Behind Staff and Behind Ledger Lines as options (for coloring purposes)
+[Engraving](/worldwideweary/MuseScore/pull/120): **Score Layout: Noteheads**: Behind Staff and Behind Ledger Lines as options (for coloring purposes)  
+[Engraving](/worldwideweary/MuseScore/pull/112): **Parentheses**: Consider ledger lines and augmentation dots during layout  
+
 
 ### Color Options
 [Color Option](/worldwideweary/MuseScore/pull/118): **Override Colors**: alter many default coloring options without touching score properties  
@@ -82,6 +84,7 @@ See links for more information/possible demonstrations
 [New Command](/worldwideweary/MuseScore/issues/29): **Note Entry** - Add pitch (A-G) below  
 [New Command](/worldwideweary/MuseScore/issues/35): **Note Entry** - Octave Shift (Quick mode for note entry: only use explicit alterations)  
 [New Command](/worldwideweary/MuseScore/issues/27): Select All Similar in [same system] and [same staff]  
+[New Command](/worldwideweary/MuseScore/pull/112): **Select next/previous beat + Add next/previous beat to range-selection**  
 [Note Entry Behavior](/worldwideweary/MuseScore/issues/22): [**Command: Add interval**] will respect existing alterations of measure.  
 ...Additionally (_Personal preference_) , adding an octave interval will apply an existing courtesy alteration if one exists on its base pitch  
 [Note Entry Behavior](/worldwideweary/MuseScore/issues/113): [**Command: Add interval**] if entry-position is on a rest, a new chord will be made with a pitched note based on the interval from the previous chord (may be of help in heavy ledger-line domains)
@@ -116,5 +119,9 @@ See links for more information/possible demonstrations
 
 
 TODO: Update text here to reflect changes of 112
-[VARIOUS](/worldwideweary/MuseScore/pull/112):
-[New Command](/worldwideweary/MuseScore/pull/112): **Select next/previous beat (+ add to range commands)**:
+
+[File Save](/worldwideweary/MuseScore/pull/112): **Save As**: applies a new timestamp for creation date instead of keeping the original  
+[File Save](/worldwideweary/MuseScore/pull/112): **Save**: includes new date tag for _last saved_ separate from creation date  
+[Updated Command](/worldwideweary/MuseScore/pull/112): **Exchange Voice Commands**: no longer require range-selection, but will apply to measure with a single element selection  
+[Updated Command](/worldwideweary/MuseScore/pull/112): **Oldschool apply-accidentals**: now will allow removal if applied when already existing  
+[Updated Command](/worldwideweary/MuseScore/pull/112): **Full Measure Rest** less restrictive requirements to perform
