@@ -16,8 +16,7 @@ See links for more information/possible demonstrations
 [New Behavior](/worldwideweary/MuseScore/pull/87): **Timeline Change**: Provide option to compress layout of rehearsal marks to be contiguous horizontally for easy navigation  
 [New Behavior](/worldwideweary/MuseScore/pull/92): **Command: Next/Prev System**: Allows to move through frames  
 [New Behavior](/worldwideweary/MuseScore/pull/86): **Command: Add Pitch**: Can be applied en masse upon a range/list selection  
-[New Behavior](/worldwideweary/MuseScore/pull/85): **String Text**: Effectively enforce string number upon linked tablature  
-[New Behavior](/worldwideweary/MuseScore/pull/81): **Save As**: If suffix non-existent during save dialog, default to compressed .MSCZ format instead of error message.  
+[New Behavior](/worldwideweary/MuseScore/pull/85): **String Number Text**: Effectively enforce string number upon linked tablature    
 [New Behavior](/worldwideweary/MuseScore/pull/76): **Change default behavior**: Always move entire chord in [_edit mode with horizontal arrows_] instead of only when chord has one notehead    
 [New Behavior](/worldwideweary/MuseScore/pull/75): **Command: Increase/Decrease Active Duration** Now also *applies* when 1) not in note-entry (same as double/half) and also 2) in note-entry *with an active range-selection*, making a stronger viable alternative to the Double/Half command pair  
 [New Behavior](/worldwideweary/MuseScore/pull/74): **Playback Cursor Positioning** - Advanced preferences to bring cursor to stop position automatically, or reset to original position. Also allow note-entry command to bring score selection to playback cursor when stopping playback  
@@ -44,14 +43,19 @@ See links for more information/possible demonstrations
 [Engraving](/worldwideweary/MuseScore/pull/96): **Score Layout: Staccatos**: Closer to beam-side  
 [Engraving](/worldwideweary/MuseScore/pull/120): **Score Layout: Noteheads**: Behind Staff and Behind Ledger Lines as options (for coloring purposes)  
 [Engraving](/worldwideweary/MuseScore/pull/112): **Parentheses**: Consider ledger lines and augmentation dots during layout  
-
+[Engraving](/worldwideweary/MuseScore/pull/122): **Score Layout: H/V/T-Frames**: keep rectangular frames of texts within the confines of the layout frame  
+[Advanced Preference](/worldwideweary/MuseScore/pull/122): **Layout: Text Lines**: allow to omit adding text lines to linked staves when applied to main staff  
 
 ### Color Options
 [Color Option](/worldwideweary/MuseScore/pull/118): **Override Colors**: alter many default coloring options without touching score properties  
 [Color Option](/worldwideweary/MuseScore/pull/117): **Invisible Elements** color control    
-[Enhancement](/worldwideweary/MuseScore/pull/117): **Advanced Preference: Fade-out Scoreview** color overlay when score/program is unfocused  
+[Advanced Preference](/worldwideweary/MuseScore/pull/117): **ScoreView: Fade-out** via invisible-color overlay when score/program doesn't have focus  
 [Enhancement](/worldwideweary/MuseScore/pull/119): **Mouse Hover Highlighting**: color is user-defined + hovering updates the accessibility toolbar  
+[Color Option](/worldwideweary/MuseScore/pull/122): **Palette Items**: can follow Override All color and Paper Color for foreground/background  
 ###  _____
+
+
+
 
 
 [Painting Behavior](/worldwideweary/MuseScore/pull/52): [**grip nodes**] and [**text cursor**] are drawn after score elements are drawn (on top in edit mode)  
@@ -67,12 +71,17 @@ See links for more information/possible demonstrations
 [Command Alteration](/worldwideweary/MuseScore/pull/42): [**Voice 1-4**] will now also select that voice's note/rest, if any, in note-entry.  
 ...Additionally allow [**Voice 1**] & [**Voice 3**] to act as [**Voice 2**] & [**Voice 4**] if selection is already voice-1 or voice-3  
 
+
+[Advanced Preference](/worldwideweary/MuseScore/pull/123): **Allow disabling Alt-Menu shortcuts** to allow for more access to Alt-modifier keyboard commands  
 [Advanced Preference](/worldwideweary/MuseScore/pull/89): **Allow highlighting rests, lyrics, and more**: similar to highlighting noteheads while in Playback state  
 [Advanced Preference](/worldwideweary/MuseScore/pull/80): **Lasso** - Don't require shift-key to begin lasso dragging, at the expense of no score-dragging  
 [Advanced Preference](/worldwideweary/MuseScore/pull/45): [**Command: Apply current palette element**] will close palettes if enabled. [**Command: Palette Search**] will, as usual, open it again  
 [Advanced Preference](/worldwideweary/MuseScore/pull/39): **Note Entry** - Allow for fifth upward/sixth downward, instead of fourth upward/fifth downward with [**Commands: Insert Note A-G**]  
-[Advanced Preference](/worldwideweary/MuseScore/pull/38): User may disable vertical note dragging (pitch) with their mouse device  
+[Advanced Preference](/worldwideweary/MuseScore/pull/38): **Mouse dragging**: user may disable vertical note-dragging (pitch) for safety purposes or whatever  
 [Advanced Preference](/worldwideweary/MuseScore/pull/37): Customizable nudge spacings for (ctrl) + arrow keys  
+[Advanced Preference](/worldwideweary/MuseScore/pull/123): **Allow IJKL letters to affect node movement** to align with personal preference of using IJKL for up/down/left/right  
+
+
 
 [New Command](/worldwideweary/MuseScore/pull/110): **Select previous slur from position**: Select nearest slur behind current selection/note-entry position  
 [New Command](/worldwideweary/MuseScore/pull/90): **Next/Prev Rehearsal Mark**: Two sets of commands for playback state and regular navigation, like with next/prev measure  
@@ -98,9 +107,12 @@ See links for more information/possible demonstrations
 [Enhancement](/worldwideweary/MuseScore/issues/13): Select and enter into Edit Mode when inserting a Text Frame from palette automatically  
 [Enhancement](/worldwideweary/MuseScore/issues/11): [**Command: Append measure(s)**] no longer loses previous score selection  
 [Enhancement](/worldwideweary/MuseScore/issues/4): **Playback** - Onscreen Keyboard - Clear initial selection when initializing playback. Restore it at stop  
-[Enhancement](/worldwideweary/MuseScore/issues/3): **Playback** - Clear initial score selection when starting playback, to be restored after stopping
+[Enhancement](/worldwideweary/MuseScore/issues/3): **Playback** - Clear initial score selection when starting playback, to be restored after stopping  
 [Enhancement](/worldwideweary/MuseScore/pull/104): **Grips**: Allow navigating through grip-nodes via 1-4 numerics instead of only tabbing  
 [Enhancement](/worldwideweary/MuseScore/pull/102): **Text Lines**: Allow texts to receive separate color from line via Element Color.  
+[Enhancement](/worldwideweary/MuseScore/pull/122): **Playback**: Allow navigating to beginning of measure by mouse-clicking on staff lines rather than requiring note/rest selection  
+[Advanced Preference](/worldwideweary/MuseScore/pull/122): **ScoreView: Playback/Navigation**: Retain current system as top/first with uniform top border spacing
+
 
 [Personal Behavior](/worldwideweary/MuseScore/pull/95): **Layout breaks**: Only apply to end of range-selection, not before also  
 [Layout ](/worldwideweary/MuseScore/pull/111): **Visibility**: accidental of note will toggle visibility when its notehead's visibility is toggled  
@@ -121,6 +133,7 @@ See links for more information/possible demonstrations
 TODO: Update text here to reflect changes of 112
 
 [File Save](/worldwideweary/MuseScore/pull/112): **Save As**: applies a new timestamp for creation date instead of keeping the original  
+[File Save](/worldwideweary/MuseScore/pull/81): **Save As**: If suffix non-existent during save dialog, default to compressed .MSCZ format instead of error message  
 [File Save](/worldwideweary/MuseScore/pull/112): **Save**: includes new date tag for _last saved_ separate from creation date  
 [Updated Command](/worldwideweary/MuseScore/pull/112): **Exchange Voice Commands**: no longer require range-selection, but will apply to measure with a single element selection  
 [Updated Command](/worldwideweary/MuseScore/pull/112): **Oldschool apply-accidentals**: now will allow removal if applied when already existing  
