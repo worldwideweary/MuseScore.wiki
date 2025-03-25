@@ -11,6 +11,10 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+
+[Enhancement](/worldwideweary/MuseScore/pull/131): **Hairpins:** New style to begin/end on stem-position of chords called "Piano style  
+[Enhancement](/worldwideweary/MuseScore/pull/128): **Text Lines with centered/broken text:** brackets/end-text/centered text follow line-angle  
+[Enhancement](/worldwideweary/MuseScore/pull/128): **Note Anchor Lines:** Can attach to a single notehead for default vertical line positioning  
 [Status Bar](/worldwideweary/MuseScore/pull/101): **Search Function:** Always show at bottom-right of status-bar  
 [New Behavior](/worldwideweary/MuseScore/pull/87): **Timeline Change**: Allow navigating to rehearsal marks during playback state  
 [New Behavior](/worldwideweary/MuseScore/pull/87): **Timeline Change**: Provide option to compress layout of rehearsal marks to be contiguous horizontally for easy navigation  
@@ -44,6 +48,11 @@ See links for more information/possible demonstrations
 [Engraving](/worldwideweary/MuseScore/pull/120): **Score Layout: Noteheads**: Behind Staff and Behind Ledger Lines as options (for coloring purposes)  
 [Engraving](/worldwideweary/MuseScore/pull/112): **Parentheses**: Consider ledger lines and augmentation dots during layout  
 [Engraving](/worldwideweary/MuseScore/pull/122): **Score Layout: H/V/T-Frames**: keep rectangular frames of texts within the confines of the layout frame  
+[Engraving](/worldwideweary/MuseScore/pull/107): **Braces/Brackets**: Layout outside of margins instead of inside (viz. MS4)  
+[Engraving](/worldwideweary/MuseScore/pull/132): **Accidentals**: specific changes that tighten certain situations. _see PR for details_  
+[Engraving](/worldwideweary/MuseScore/pull/133): **Tuples**: updated slope and positioning layout for personal reasons. _see PR for details_  
+[Layout](/worldwideweary/MuseScore/pull/111): **Visibility**: accidental of note will toggle visibility when its notehead's visibility is toggled  
+
 [Advanced Preference](/worldwideweary/MuseScore/pull/122): **Layout: Text Lines**: allow to omit adding text lines to linked staves when applied to main staff  
 
 ### Color Options
@@ -115,8 +124,6 @@ See links for more information/possible demonstrations
 
 
 [Personal Behavior](/worldwideweary/MuseScore/pull/95): **Layout breaks**: Only apply to end of range-selection, not before also  
-[Layout ](/worldwideweary/MuseScore/pull/111): **Visibility**: accidental of note will toggle visibility when its notehead's visibility is toggled  
-[Layout](/worldwideweary/MuseScore/pull/107): **Braces/Brackets**: Layout outside of margins instead of inside (viz. MS4)  
 [Fix](/worldwideweary/MuseScore/pull/105): **Layout - Arpeggios**: When cross-staffing via Ctrl+Down, keep appropriate layout  
 [Fix](/worldwideweary/MuseScore/pull/101): **Status Bar: Show characters**: More glyphs show normally when reading from text-base  
 [Fix](/worldwideweary/MuseScore/pull/79): **Piano Roll Editor**: Make "Change Playback Length" default view (like in 3.6.2)  
