@@ -9,6 +9,6 @@ Toward the end of the year (_2021.09.01_), a Pull Request (https://github.com/mu
 
 # What is this?
 
-Merely an attempt at maintaining a cleaner version of my own local/personal changes on top of these "3.7" changes. Also would like to document what had previously been merged from my previous requests for my own personal "chronicle" - not much, but figure it to be a good practice. I should probably attempt to maintain some sort of Changelog with demonstrations of before/after behaviors.
+Merely an attempt at maintaining a cleaner version of my own local/personal changes on top of these "3.7" changes. Also would like to document what had previously been merged from my previous requests for my own personal "chronicle" - not much, but figure it to be a good practice. A Changelog exists with reference to corresponding PRs/Issues, many of which provide demonstrations of the behavioral differences.
 
 Initialized `2024.09.23`
