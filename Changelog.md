@@ -12,7 +12,7 @@ See links for more information/possible demonstrations
 ***
 
 
-[Enhancement](/worldwideweary/MuseScore/pull/131): **Hairpins:** New style to begin/end on stem-position of chords called "Piano style  
+[Enhancement](/worldwideweary/MuseScore/pull/131): **Hairpins:** New style to begin/end on stem-position of chords called "Piano style"  
 [Enhancement](/worldwideweary/MuseScore/pull/128): **Text Lines with centered/broken text:** brackets/end-text/centered text follow line-angle  
 [Enhancement](/worldwideweary/MuseScore/pull/128): **Note Anchor Lines:** Can attach to a single notehead for default vertical line positioning  
 [Status Bar](/worldwideweary/MuseScore/pull/101): **Search Function:** Always show at bottom-right of status-bar  
@@ -34,7 +34,6 @@ See links for more information/possible demonstrations
 [New Behavior](/worldwideweary/MuseScore/pull/68): **Copy/Paste**: Tempo texts can be copied/pasted in bulk via list-selection (vis. copying Harmony texts)  
 [New Behavior](/worldwideweary/MuseScore/pull/67): **Note Entry: Backspace** will delete entire chords, and back-track through rests to previous chord   
 [New Behavior](/worldwideweary/MuseScore/pull/61): **Note Entry** (_Rhythm Mode_): Untoggle augmentation when changing duration. Also autofill tuplets and move forward  
-[New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)    
 [New Behavior](/worldwideweary/MuseScore/pull/59): **Harmony Texts**: [_Ctrl+Enter_] will vertically stack a new chord with underline properties to ease achieving a "polychord" look  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Z-Order** (Advanced Preference) can be altered to draw behind all score elements or overlay them  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Personal change**: Cursor is slightly thinner. Note-Entry cursor is slightly more opaque than default 3.6.2  
@@ -51,6 +50,9 @@ See links for more information/possible demonstrations
 [Engraving](/worldwideweary/MuseScore/pull/107): **Braces/Brackets**: Layout outside of margins instead of inside (viz. MS4)  
 [Engraving](/worldwideweary/MuseScore/pull/132): **Accidentals**: specific changes that tighten certain situations. _see PR for details_  
 [Engraving](/worldwideweary/MuseScore/pull/133): **Tuples**: updated slope and positioning layout for personal reasons. _see PR for details_  
+[Engraving](/worldwideweary/MuseScore/pull/134): **Articulations**: > accents closer to noteheads @ 0.00sp from score-settings  
+[Engraving](/worldwideweary/MuseScore/pull/134): **Articulations**: fixed erroneously receiving slight stem-size offset with mirrored notes on chord  
+[Engraving](/worldwideweary/MuseScore/pull/134): **Key Signatures**: C Major courtesy naturals at end of system will also show at beginning of new system  
 [Layout](/worldwideweary/MuseScore/pull/111): **Visibility**: accidental of note will toggle visibility when its notehead's visibility is toggled  
 
 [Advanced Preference](/worldwideweary/MuseScore/pull/122): **Layout: Text Lines**: allow to omit adding text lines to linked staves when applied to main staff  
@@ -61,8 +63,14 @@ See links for more information/possible demonstrations
 [Advanced Preference](/worldwideweary/MuseScore/pull/117): **ScoreView: Fade-out** via invisible-color overlay when score/program doesn't have focus  
 [Enhancement](/worldwideweary/MuseScore/pull/119): **Mouse Hover Highlighting**: color is user-defined + hovering updates the accessibility toolbar  
 [Color Option](/worldwideweary/MuseScore/pull/122): **Palette Items**: can follow Override All color and Paper Color for foreground/background  
-###  _____
 
+### Fingering Text
+[New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)  
+[Enhancement](/worldwideweary/MuseScore/pull/115): **Fingering Text**: Begin fingering entry on next note if starting on a rest  
+[Enhancement](/worldwideweary/MuseScore/pull/115): **Fingering Text**: Adv. Pref to always use single-voice layout algorithm  
+[Enhancement](/worldwideweary/MuseScore/pull/115): **Fingering Text**: When autoplace is off, place text right above notehead  
+[New Command](/worldwideweary/MuseScore/pull/115): **Fingering Text**: Toggle visibility for all fingerings  
+[Modified Command](/worldwideweary/MuseScore/pull/115): **Beam style**: shortcuts can affect fingering placement as LH-Guitar style vs normal  
 
 
 
