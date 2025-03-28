@@ -52,17 +52,24 @@ See links for more information/possible demonstrations
 [Engraving](/worldwideweary/MuseScore/pull/133): **Tuples**: updated slope and positioning layout for personal reasons. _see PR for details_  
 [Engraving](/worldwideweary/MuseScore/pull/134): **Articulations**: > accents closer to noteheads @ 0.00sp from score-settings  
 [Engraving](/worldwideweary/MuseScore/pull/134): **Articulations**: fixed erroneously receiving slight stem-size offset with mirrored notes on chord  
+[New Behavior](/worldwideweary/MuseScore/pull/112): **Articulations**: Can be applied when articulation(s) are selected  
+
 [Engraving](/worldwideweary/MuseScore/pull/134): **Key Signatures**: C Major courtesy naturals at end of system will also show at beginning of new system  
 [Layout](/worldwideweary/MuseScore/pull/111): **Visibility**: accidental of note will toggle visibility when its notehead's visibility is toggled  
 
 [Advanced Preference](/worldwideweary/MuseScore/pull/122): **Layout: Text Lines**: allow to omit adding text lines to linked staves when applied to main staff  
 
+
+
 ### Color Options
 [Color Option](/worldwideweary/MuseScore/pull/118): **Override Colors**: alter many default coloring options without touching score properties  
 [Color Option](/worldwideweary/MuseScore/pull/117): **Invisible Elements** color control    
-[Advanced Preference](/worldwideweary/MuseScore/pull/117): **ScoreView: Fade-out** via invisible-color overlay when score/program doesn't have focus  
-[Enhancement](/worldwideweary/MuseScore/pull/119): **Mouse Hover Highlighting**: color is user-defined + hovering updates the accessibility toolbar  
+[Color Option](/worldwideweary/MuseScore/pull/117): **ScoreView: Fade-out** via invisible-color overlay when score/program doesn't have focus  
 [Color Option](/worldwideweary/MuseScore/pull/122): **Palette Items**: can follow Override All color and Paper Color for foreground/background  
+[Enhancement](/worldwideweary/MuseScore/pull/119): **Mouse Hover Highlighting**: color is user-defined + hovering updates the accessibility toolbar  
+[Toolbar Drop-down](/worldwideweary/MuseScore/pull/138): **Override Colors**: provide easy access to override and other coloring options without requiring advanced preferences dialogue  
+
+
 
 ### Fingering Text
 [New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)  
@@ -99,7 +106,7 @@ See links for more information/possible demonstrations
 [Advanced Preference](/worldwideweary/MuseScore/pull/123): **Allow IJKL letters to affect node movement** to align with personal preference of using IJKL for up/down/left/right  
 
 
-
+[New Command](/worldwideweary/MuseScore/pull/135): **Export MIDI (automatically)**: separate files for each part, with no dialogues  
 [New Command](/worldwideweary/MuseScore/pull/110): **Select previous slur from position**: Select nearest slur behind current selection/note-entry position  
 [New Command](/worldwideweary/MuseScore/pull/90): **Next/Prev Rehearsal Mark**: Two sets of commands for playback state and regular navigation, like with next/prev measure  
 [New Command](/worldwideweary/MuseScore/pull/46): [**Add Pedal**] applies within and without note-entry via command or MIDI sustain pedal. _See PR for more details._  
@@ -128,6 +135,7 @@ See links for more information/possible demonstrations
 [Enhancement](/worldwideweary/MuseScore/pull/104): **Grips**: Allow navigating through grip-nodes via 1-4 numerics instead of only tabbing  
 [Enhancement](/worldwideweary/MuseScore/pull/102): **Text Lines**: Allow texts to receive separate color from line via Element Color.  
 [Enhancement](/worldwideweary/MuseScore/pull/122): **Playback**: Allow navigating to beginning of measure by mouse-clicking on staff lines rather than requiring note/rest selection  
+[Enhancement](/worldwideweary/MuseScore/pull/137): **Page Settings Dialog*: Fix awkward single-digit entry and decrease step-size  
 [Advanced Preference](/worldwideweary/MuseScore/pull/122): **ScoreView: Playback/Navigation**: Retain current system as top/first with uniform top border spacing
 
 
@@ -152,4 +160,5 @@ TODO: Update text here to reflect changes of 112
 [File Save](/worldwideweary/MuseScore/pull/112): **Save**: includes new date tag for _last saved_ separate from creation date  
 [Updated Command](/worldwideweary/MuseScore/pull/112): **Exchange Voice Commands**: no longer require range-selection, but will apply to measure with a single element selection  
 [Updated Command](/worldwideweary/MuseScore/pull/112): **Oldschool apply-accidentals**: now will allow removal if applied when already existing  
-[Updated Command](/worldwideweary/MuseScore/pull/112): **Full Measure Rest** less restrictive requirements to perform
+[Updated Command](/worldwideweary/MuseScore/pull/112): **Full Measure Rest** less restrictive requirements to perform  
+[Updated Command](/worldwideweary/MuseScore/pull/136): **Pitch Up/Down** transposes accompanied Harmony & Key-Signatures within a range selection without note-entry  
