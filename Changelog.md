@@ -11,6 +11,7 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
+TODO: Gotta categorize things better in here
 
 [Enhancement](/worldwideweary/MuseScore/pull/131): **Hairpins:** New style to begin/end on stem-position of chords called "Piano style"  
 [Enhancement](/worldwideweary/MuseScore/pull/128): **Text Lines with centered/broken text:** brackets/end-text/centered text follow line-angle  
@@ -67,9 +68,12 @@ See links for more information/possible demonstrations
 [Color Option](/worldwideweary/MuseScore/pull/117): **ScoreView: Fade-out** via invisible-color overlay when score/program doesn't have focus  
 [Color Option](/worldwideweary/MuseScore/pull/122): **Palette Items**: can follow Override All color and Paper Color for foreground/background  
 [Enhancement](/worldwideweary/MuseScore/pull/119): **Mouse Hover Highlighting**: color is user-defined + hovering updates the accessibility toolbar  
-[Toolbar Drop-down](/worldwideweary/MuseScore/pull/138): **Override Colors**: provide easy access to override and other coloring options without requiring advanced preferences dialogue  
 
-
+### Toolbar
++ [Enable/Disable playback while editing](/Jojo-Schmitz/MuseScore/pull/423) 
++ [Enable/Disable mouse note-entry](/Jojo-Schmitz/MuseScore/pull/330)
++ [Toolbar Drop-down](/worldwideweary/MuseScore/pull/138): **Override Colors**: provide easy access to override and other coloring options without requiring advanced preferences dialogue 
++ [Toolbar Drop-down](/worldwideweary/MuseScore/pull/139): **Various Options**: quick access to enable/disable various options program-wide
 
 ### Fingering Text
 [New Behavior](/worldwideweary/MuseScore/pull/60): **Fingering Text Entry**: upgrades for faster entry (auto forward, tabbing, chord skipping)  
@@ -79,8 +83,8 @@ See links for more information/possible demonstrations
 [New Command](/worldwideweary/MuseScore/pull/115): **Fingering Text**: Toggle visibility for all fingerings  
 [Modified Command](/worldwideweary/MuseScore/pull/115): **Beam style**: shortcuts can affect fingering placement as LH-Guitar style vs normal  
 
-
-
+### Text lines
++ [Text Line Option](/worldwideweary/MuseScore/pull/140): **En Passant Visibility**: temporarily make visible a text-line during its tick span during playback (if invisible), otherwise highlight it. An advanced preference can disable honoring this attribute. 
 
 [Painting Behavior](/worldwideweary/MuseScore/pull/52): [**grip nodes**] and [**text cursor**] are drawn after score elements are drawn (on top in edit mode)  
 [New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next/prev measure**] will maintain current track if that track contains a chord/rest in next/prev measure  
