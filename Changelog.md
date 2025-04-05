@@ -84,8 +84,7 @@ TODO: Gotta categorize things better in here
 [Modified Command](/worldwideweary/MuseScore/pull/115): **Beam style**: shortcuts can affect fingering placement as LH-Guitar style vs normal  
 
 ### Text lines
-+ [Text Line Option](/worldwideweary/MuseScore/pull/140): **En Passant Visibility**: temporarily make visible a text-line during its tick span during playback (if invisible), otherwise highlight it. An advanced preference can disable honoring this attribute. 
-
+[Text Line Option](/worldwideweary/MuseScore/pull/140): **En Passant Visibility**: temporarily make visible a text-line during its tick span during playback (if invisible), otherwise highlight it. An advanced preference can disable honoring this attribute.  
 [Painting Behavior](/worldwideweary/MuseScore/pull/52): [**grip nodes**] and [**text cursor**] are drawn after score elements are drawn (on top in edit mode)  
 [New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next/prev measure**] will maintain current track if that track contains a chord/rest in next/prev measure  
 [New Behavior(s)](/worldwideweary/MuseScore/pull/55): [**next measure**] will take user to the last chord-rest if already in last measure, instead of doing nothing (3.6.2)  
