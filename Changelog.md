@@ -41,6 +41,7 @@ TODO: Gotta categorize things better in here
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by beat** (Advanced Preference) instead of "continually" or per-segment by default  
 [Playback Cursor](/worldwideweary/MuseScore/pull/56): **Move by measure** (Advanced Preference) similar to musescore.com during playback  
 
+[Measure Properties](/worldwideweary/MuseScore/pull/146): **Score Layout: ChordRests**: Option to automatically center when ChordRest fills entire measure  
 [Engraving](/worldwideweary/MuseScore/pull/100): **Score Layout: Ties**: Personal changes  
 [Engraving](/worldwideweary/MuseScore/pull/99): **Score Layout: Slurs**: Personal changes  
 [Engraving](/worldwideweary/MuseScore/pull/97): **Score Layout: Slurs**: Extension between systems will span to end of last barline like 3.6.2  
