@@ -175,7 +175,7 @@ See links for more information/possible demonstrations
 + [Advanced Preference](/worldwideweary/MuseScore/pull/123): **Allow disabling Alt-Menu shortcuts** to allow for more access to Alt-modifier keyboard commands  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/80): **Lasso** - Don't require shift-key to begin lasso dragging, at the expense of no score-dragging  
 + [New Command](/worldwideweary/MuseScore/issues/31): Master Command - Toggle visibility of all unprintable/invisible elements  
-+ [Enhancement](/worldwideweary/MuseScore/pull/137): **Page Settings Dialog*: Fix awkward single-digit entry and decrease step-size  
++ [Enhancement](/worldwideweary/MuseScore/pull/137): **Page Settings Dialog**: Fix awkward single-digit entry and decrease step-size  
 + [Personal Behavior](/worldwideweary/MuseScore/pull/95): **Layout breaks**: Only apply to end of range-selection, not before also  
 
 
