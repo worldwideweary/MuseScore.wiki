@@ -11,12 +11,11 @@ See links for more information/possible demonstrations
 [3.7 Evolution](/Jojo-Schmitz/MuseScore/pull/597): **Enhancement**: Master Volume will be remembered and restored when starting application
 ***
 
-### TODO: Gotta categorize things better in here
-
 
 
 
 ### Hairpins:
+
 + [New Behavior](/worldwideweary/MuseScore/pull/46): **à la slurs** during Note Entry. _See PR for more details_.  
 + [New Style](/worldwideweary/MuseScore/pull/131): Allow to begin/end on stem-position of chords, called "Piano style"  
 + [Enhancement](/worldwideweary/MuseScore/pull/62): Will be appropriately selected when first placing onto score to have correct Inspector options
@@ -51,19 +50,18 @@ See links for more information/possible demonstrations
 
 
 
+
 ### Navigation
 
 + [Updated Command](/worldwideweary/MuseScore/pull/92): **Next/Prev System**: Allows to move through frames  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/38): **Mouse dragging**: user may disable vertical note-dragging (pitch) for safety purposes or whatever  
 + [New Command](/worldwideweary/MuseScore/pull/90): **Next/Prev Rehearsal Mark**: Two sets of commands for playback state and regular navigation, like with next/prev measure  
-+ [New Command](/worldwideweary/MuseScore/pull/40): Shortcut to open Preferences Dialog  
++ [New Command](/worldwideweary/MuseScore/pull/40): **Open Preference Dialog** shortcut  
 + [New Command](/worldwideweary/MuseScore/pull/41): [**Go to next/previous staff**] without traversing voices  
 + [New Command](/worldwideweary/MuseScore/pull/114): [**Convert Range Selection to List Selection**]. [**Alternatively: Cycle through elements**] such as stem/accidental/beam/flag  
 + [New Command](/worldwideweary/MuseScore/issues/27): Select All Similar in [same system] and [same staff]  
 + [New Command](/worldwideweary/MuseScore/pull/112): **Select next/previous beat + Add next/previous beat to range-selection**  
 + [Enhancement](/worldwideweary/MuseScore/pull/122): **Playback**: Allow navigating to beginning of measure by mouse-clicking on staff lines rather than requiring note/rest selection  
-
-
 
 
 
@@ -104,7 +102,6 @@ See links for more information/possible demonstrations
 
 
 
-
 ### Playback
 
 + [Advanced Preference](/worldwideweary/MuseScore/pull/74): **Cursor Positioning**: Allow bringing cursor to stop position automatically, or reset to original position instead.  
@@ -117,8 +114,6 @@ See links for more information/possible demonstrations
 + [Enhancement](/worldwideweary/MuseScore/issues/4): **Onscreen Keyboard** clears initial selection when initializing playback. Restore it at stop  
 + [Enhancement](/worldwideweary/MuseScore/issues/3): **Score Selection** clears initial selection when starting playback, to be restored after stopping  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/122): **ScoreView: Playback & Navigation**: Retain current system as top/first with uniform top border spacing
-
-
 
 
 
@@ -167,10 +162,6 @@ See links for more information/possible demonstrations
 
 
 
-
-
-
-
 ### Play Panel
 
 + [Enhancement](/worldwideweary/MuseScore/pull/72): Auto-focus onto Master Volume when activating/showing panel  
@@ -186,8 +177,6 @@ See links for more information/possible demonstrations
 + [New Command](/worldwideweary/MuseScore/issues/31): Master Command - Toggle visibility of all unprintable/invisible elements  
 + [Enhancement](/worldwideweary/MuseScore/pull/137): **Page Settings Dialog*: Fix awkward single-digit entry and decrease step-size  
 + [Personal Behavior](/worldwideweary/MuseScore/pull/95): **Layout breaks**: Only apply to end of range-selection, not before also  
-
-
 
 
 
@@ -213,7 +202,6 @@ See links for more information/possible demonstrations
 + [Advanced Preference](/worldwideweary/MuseScore/pull/118): **Override Colors**: alter many default coloring options without touching score properties  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/117): **Invisible Elements** color control    
 + [Advanced Preference](/worldwideweary/MuseScore/pull/122): **Palette Items**: can follow Override All color and Paper Color for foreground/background  
-
 
 
 
