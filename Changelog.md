@@ -26,7 +26,7 @@ See links for more information/possible demonstrations
 ### Text Lines
  
 + [New Property](/worldwideweary/MuseScore/pull/128): Text may be horizontally centered on line and may also break through line for empty background  
-+ [Enhancement](/worldwideweary/MuseScore/pull/128): End text + Centered Begin text + Hooks follow line angles  
++ [Enhancement](/worldwideweary/MuseScore/pull/128): End text + Centered Begin text + Hooks follow line angles (arrow-lines work well, etc)   
 + [Enhancement](/worldwideweary/MuseScore/pull/128): **Note Anchor Lines** can be placed upon a single notehead, and by default will be a straight vertical line  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/122): **Layout: Text Lines**: allow to omit adding text lines to linked staves when applied to main staff  
 + [New Property](/worldwideweary/MuseScore/pull/140): **En Passant Visibility**: temporarily make visible a text-line during its tick span during playback (if invisible), otherwise highlight it. Advanced preference may disable honoring the attribute  
