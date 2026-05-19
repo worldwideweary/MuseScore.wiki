@@ -97,10 +97,12 @@ See links for more information/possible demonstrations
 + [Personal Alteration](/worldwideweary/MuseScore/pull/133): **Tuples**: updated slope and positioning layout. _see PR for details_  
 + [Enhancement](/worldwideweary/MuseScore/pull/134): **Articulations**: > accents closer to noteheads @ 0.00sp from score-settings  
 + [Enhancement](/worldwideweary/MuseScore/pull/134): **Articulations**: fixed erroneously receiving slight stem-size offset with mirrored notes on chord  
++ [Enhancement](/worldwideweary/MuseScore/pull/170): **Articulations**: less further away from slurs, and layout before slurs.  
 + [Personal Alteration](/worldwideweary/MuseScore/pull/134): **Key Signatures**: C Major courtesy naturals at end of system will also show at beginning of new system  
 + [User Control](/worldwideweary/MuseScore/issues/20): **Textline's dash-width limit** is increased  
 + [Advanced Preference](/worldwideweary/MuseScore/issues/16): **System bracket height** control  
 + [Enhancement](/worldwideweary/MuseScore/pull/164): **Rectangular Text Frames**: No longer "force" certain ratios  
+
 
 
 
@@ -145,6 +147,7 @@ See links for more information/possible demonstrations
 
 ### Note Entry (...and some navigation...)
 
++ [New Behavior(s)](/worldwideweary/MuseScore/pull/171): **Note Entry Auto Switch Mode**: Rhythm and Repitch mode act as one now. Rhythm first, then Repitch, all without needing to change modes. There are some extra enhancements involved to speed up entry: See PR for details.  
 + [New Behavior(s)](/worldwideweary/MuseScore/pull/50): **Note Entry Mode allows for range-selection** and certain commands. Will be a means to Chord/Rest voice filtering in another feature. 
 + [Enhancement](/worldwideweary/MuseScore/pull/67): **Backspace** will delete entire chords, and back-track through rests to previous chord   
 + [Advanced Preference](/worldwideweary/MuseScore/pull/70): Option to force Voice-2 under Voice-1 during note entry  
@@ -219,6 +222,7 @@ See links for more information/possible demonstrations
 
 ### Other Commands / Program Changes
 
++ [New Feature](/worldwideweary/MuseScore/pull/171): **Stop Watch**: Help time duration of using the program for whatever reason: located on status bar.  
 + [Enhancement](/worldwideweary/MuseScore/pull/69): **Empty Images**: via "Add Image" shortcut - acts as a visual-only aleatoric box (frames background color)  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/123): **Allow disabling Alt-Menu shortcuts** to allow for more access to Alt-modifier keyboard commands  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/80): **Lasso** - Don't require shift-key to begin lasso dragging, at the expense of no score-dragging  
@@ -262,7 +266,7 @@ See links for more information/possible demonstrations
 
 ### Chord Symbols
 
-+ [New Behavior](/worldwideweary/MuseScore/pull/59): **_Ctrl+Enter_** will vertically stack a new harmony text with underline properties to ease achieving a "polychord" look  
++ [New Behavior](/worldwideweary/MuseScore/pull/59): **_Ctrl+Enter_** will vertically stack a new harmony text with underline properties to ease achieving a "polychord" look. Update: Apparently MSS4 has since gotten something built in to do this now
 
 
 
@@ -299,6 +303,9 @@ See links for more information/possible demonstrations
 + [Modified Command](/worldwideweary/MuseScore/pull/115): **Beam style**: shortcuts can affect fingering placement as LH-Guitar style vs normal   
 + [New Behavior](/worldwideweary/MuseScore/pull/170): **Fingering Text Entry**: CTRL+M ("Hardwired" for now) will toggle/untoggle LH-Guitar fingering for convenience  
 + [New Behavior](/worldwideweary/MuseScore/pull/170): **Fingering Text Entry**: Because of automatic moving forward, I've limited the "jump to next note" to only be up to the next system ahead, just in case there's a large gap between current note entry position and some extra section later in the score.  
++ [Enhancement](/worldwideweary/MuseScore/pull/170): **Fingering**: Strange/peculiar offsetting with non-beamed notes no longer occurs  
++ [Enhancement](/worldwideweary/MuseScore/pull/170): **Fingering**: Consider arpeggios during layout.  
+
 
 
 
@@ -333,16 +340,6 @@ See links for more information/possible demonstrations
 + [New Command](/worldwideweary/MuseScore/pull/135): **Export MIDI (automatically)**: separate files for each part, with no dialogues  
 + [New Command](/worldwideweary/MuseScore/pull/176): **File > Close All**: Close all opened scores  
 + [New File Menu](/worldwideweary/MuseScore/pull/176): **Save/Load Currently Opened Scores As Archived**: Similar to "Recent Score" list, but distinct with slightly more control of being able to manually store and reload them all at once.
-
-
-Newer behavior:
-
-
-+ [Enhancement](/worldwideweary/MuseScore/pull/170): **Articulations**: less further away from slurs, and layout before slurs.
-
-+ [Enhancement](/worldwideweary/MuseScore/pull/170): **Fingering**: peculiar offsetting with non-beamed notes no longer occurs
-
-+ [Enhancement](/worldwideweary/MuseScore/pull/170): **Fingering**: Consider arpeggios during layout.
 
 
 ## Speed Up
