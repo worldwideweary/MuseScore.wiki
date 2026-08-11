@@ -44,7 +44,9 @@ See links for more information/possible demonstrations
 
 ### Status Bar
 
-+ [Search Function](/worldwideweary/MuseScore/pull/101): will always show at bottom-right of status bar 
++ [Score Progress](/worldwideweary/MuseScore/pull/210): Show loading/relayout/saving/and midi rendering  progress bars of scores in status bar. When loading, user can press Escape to cancel the action. Also manifests during Restore Session on the Splash Screen.  
++ [Information](/worldwideweary/MuseScore/pull/198): Show final midi velocity on selected/hovered note  
++ [Search Function](/worldwideweary/MuseScore/pull/101): will always show at bottom-right of status bar. Enter/Return is required to complete search 
 + [Enhancement](/worldwideweary/MuseScore/pull/119): show _page number_, _current out of total measures_, and _relative/absolute measure_  
 
 
@@ -64,6 +66,8 @@ See links for more information/possible demonstrations
 
 ### Navigation
 
++ [Search Functionality](/worldwideweary/MuseScore/pull/210): **Search by tick**: for debugging purposes, user can type numerator / (forwardslash) denominator to go to a specific tick area in score          
++ [New Alternative Toolbar Icon](/worldwideweary/MuseScore/pull/208): **Goto Empty Trailing Measure**      
 + [Updated Command](/worldwideweary/MuseScore/pull/92): **Next/Prev System**: Allows to move through frames  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/38): **Mouse dragging**: user may disable vertical note-dragging (pitch) for safety purposes or whatever  
 + [New Command](/worldwideweary/MuseScore/pull/90): **Next/Prev Rehearsal Mark**: Two sets of commands for playback state and regular navigation, like with next/prev measure  
@@ -83,6 +87,8 @@ See links for more information/possible demonstrations
 
 ### Layout
 
++ [New Attribute](/worldwideweary/MuseScore/pull/213): **Vertical and Text Frames**: "Bind to Next System" to allow requiring to be laid-out with its following system, which may be another frame or a musical system. Useful to bypass the need for hardcoded page breaks.    
++ [Enhancement](/worldwideweary/MuseScore/pull/195): **Crossbeams/Articulations/Fingering**: Cross-staffing should now have more correct default positionings without requiring manual adjustment      
 + [Enhancement](/worldwideweary/MuseScore/pull/85): **String Number Text**: Effectively enforce string number upon linked tablature    
 + [Measure Properties](/worldwideweary/MuseScore/pull/146): **ChordRests**: Allow to automatically center within measure when ChordRest duration fills entire measure  
 + [Personal Alteration](/worldwideweary/MuseScore/pull/100): **Ties**  
@@ -112,6 +118,9 @@ See links for more information/possible demonstrations
 
 ### Edit Mode/Editing
 
++ [New Behavior](/worldwideweary/MuseScore/pull/216): **Text Frames**: Automatic Wordwrapping + a "Hardcode" command to convert into literal linebreaks for being able to be used in other versions of MuseScore that don't have this feature.  
++ [New Behavior](/worldwideweary/MuseScore/pull/211): **Curly Quotes**: Automatically replace quotes with curly quotes. If undesired, use CtrL+'/" for vertical slabs    
++ [New Behavior](/worldwideweary/MuseScore/issues/183): **Edit Mode**: Visual cue now represents active edit-mode upon a note/rest  
 + [Enhancement](/worldwideweary/MuseScore/pull/76): **Change default behavior**: Always move entire chord in [_edit mode with horizontal arrows_] instead of only when chord has one notehead  
 + [Enhancement](/worldwideweary/MuseScore/pull/52): [**Grip Nodes**] and [**Text Cursor**] are drawn _after_ score elements are drawn (so as to guarantee visibility)  
 + [Command Alteration](/worldwideweary/MuseScore/pull/44): [**Voice 1**] activates _edit mode_ when an element with more than one grip-node is selected. _For personal preference due to using TAB for Voice-1 command._  
@@ -126,8 +135,11 @@ See links for more information/possible demonstrations
 
 
 
+
+
 ### Playback
 
++ [Fix](/worldwideweary/MuseScore/issues/186): **Two Note Tremolos:** The on-score highlighting of tremolos is now corrected and precise       
 + [Advanced Preference](/worldwideweary/MuseScore/pull/74): **Cursor Positioning**: Allow bringing cursor to stop position automatically, or reset to original position instead.  
 + [Updated Command](/worldwideweary/MuseScore/pull/74): **Cursor Positioning**: **Enter Note-Entry** command will bring score selection to playback cursor when stopping playback  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/89): **Allow highlighting rests, lyrics, and more**: similar to highlighting noteheads while in Playback state  
@@ -139,10 +151,7 @@ See links for more information/possible demonstrations
 + [Enhancement](/worldwideweary/MuseScore/issues/3): **Score Selection** clears initial selection when starting playback, to be restored after stopping  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/122): **ScoreView: Playback & Navigation**: Retain current system as top/first with uniform top border spacing  
 + [Enhancement](/worldwideweary/MuseScore/pull/175): **ScoreView: Playback & Navigation**: Automatically reset MIDI Input when starting playback. This will help if MIDI device turned off/on before playing. 
-
-
-
-
++ [Enhancement](/worldwideweary/MuseScore/pull/204): **ScoreView: Playback & Navigation**: Automatically reset MIDI Input when starting playback is now contingent upon an advanced preference so it can be turned on or off depending on user's need, since it can introduce a slight lag on activation of playback, which may be tolerable or not depending on context.  
 
 
 ### Note Entry (...and some navigation...)
@@ -166,7 +175,8 @@ See links for more information/possible demonstrations
 + [New Behavior](/worldwideweary/MuseScore/pull/49): **Apply Palette: Time Signatures**  will afterwards have a valid ChordRest selected  
 + [New Behavior](/worldwideweary/MuseScore/pull/48): **Apply Palette: Barlines**  will apply at end of last measure when cursor has just entered into a new measure from note-entry.  
 + [Efficiency](/worldwideweary/MuseScore/pull/71): **Apply Palette: Clef**: will be placed behind note-entry cursor rather than score selection, streamlining the note entry process  
-+ [Efficiency](/worldwideweary/MuseScore/issues/14): **Apply Palette: Frame**: no longer require a range-selection in order to be inserted (will use current selected element for measure)
++ [Efficiency](/worldwideweary/MuseScore/issues/14): **Apply Palette: Frame**: no longer require a range-selection in order to be inserted (will use current selected element for measure)  
++ [Efficiency](/worldwideweary/MuseScore/issues/188): **Apply Palette: Jumps & Markers**: no longer require a range-selection in order to be inserted (will use current selected element for measure)  
 + [Updated Command](/worldwideweary/MuseScore/pull/112): **Apply Palette Item**: no longer require a user-defined shortcut when focused in palette, but will work with Return/Enter  (Also merged into MS4)
 + [Updated Command](/worldwideweary/MuseScore/pull/112): **Exchange Voice Commands**: no longer require range-selection, but will apply to measure with a single element selection  
 + [New Behavior](/worldwideweary/MuseScore/pull/47): **Active Slur in Note Entry**: will de-active if user performs a large move command (e.g. next measure)  
@@ -204,7 +214,7 @@ See links for more information/possible demonstrations
 + [New Behavior](/worldwideweary/MuseScore/pull/170): **Score View: Slur Extending**: When new system is reached, update view to follow. Also applies to other Spanners. Especially useful for when needing to "Select Slur" command to get the slur of a previous system in order to extend it to another system and see what's going on while doing it.  
 + [New Command](/worldwideweary/MuseScore/pull/170): **Select next slur from position**: which can be defined with "S" (default slur function), so user can have Alt+S for [Select previous slur], and only once a slur is selected, "S" can move to the next slur. Also selects other segment lines like Pedals and Crescendos  
 + [Command Alteration](/worldwideweary/MuseScore/pull/170): **Select previous/next slur**: When a particular spanner-type besides a slur is selected, these commands will keep that type honored and find the next/prev one of that type, e.g. a pedal line.  
-
++ [Experimental](/worldwideweary/MuseScore/pull/210): **Alternative Color to all elements outside of current/active measure**: only happens in note-entry and playback if advanced preference color is customized.  
 
 
 
@@ -220,8 +230,14 @@ See links for more information/possible demonstrations
 
 
 
-### Other Commands / Program Changes
 
+
+
+### Other Commands / Program Changes
+ 
++ [New Command](/worldwideweary/MuseScore/issues/196): **Cycle Notehead Scheme**: switch between Normal/Movable Solfeggio/Pitch name notehead schemes with a shortcut: allows for multiples with range selection     
++ [New Feature](/worldwideweary/MuseScore/issues/196): **Solfeggio Noteheads**: mode information is taken into account for "movable do". Numerical interval noteheads are desired, but that requires a peculiar font update that I haven't included yet into the repository: it's a hack to switch them out from regular solfeggio instead of being able to have an extra option.      
++ [New Feature](/worldwideweary/MuseScore/issues/200): **Workspaces**: store most advanced preferences into the workspaces. Things like different color overrides and whatever else that has been added into this series are included    
 + [New Feature](/worldwideweary/MuseScore/pull/171): **Stop Watch**: Help time duration of using the program for whatever reason: located on status bar.  
 + [Enhancement](/worldwideweary/MuseScore/pull/69): **Empty Images**: via "Add Image" shortcut - acts as a visual-only aleatoric box (frames background color)  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/123): **Allow disabling Alt-Menu shortcuts** to allow for more access to Alt-modifier keyboard commands  
@@ -233,6 +249,16 @@ See links for more information/possible demonstrations
 + [Enhancement](/worldwideweary/MuseScore/pull/152): **Annotation**: Option to draw a rectangle (highlite or empty options) free-hand anywhere in the score  
 + [Enhancement](/worldwideweary/MuseScore/pull/157): **Program Start**: Option to automatically restore previous session if program quit unexpectedly instead of prompting  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/175): **Cmd: Fullscreen**: Option to make invisible the file menu + Toolbars + File tabs  
+
+
+
+
+
+
+### Palettes
+
++ [Enhancement](/worldwideweary/MuseScore/issues/180): Measure numbers can be manually applied to show on a particular measure  
++ [Efficiency](/worldwideweary/MuseScore/issues/190): **Frame texts**: can be applied to a frame (needs user to save particular palette items first) rather than needing to use shortcuts/menu commands    
 
 
 
@@ -257,6 +283,8 @@ See links for more information/possible demonstrations
 
 
 
+
+
 ### Copy/Paste
 
 + [New Behavior](/worldwideweary/MuseScore/pull/68): Tempo texts can be copied/pasted in bulk via list-selection (vis. copying Harmony texts)  
@@ -264,9 +292,15 @@ See links for more information/possible demonstrations
 
 
 
+
+
+
 ### Chord Symbols
 
 + [New Behavior](/worldwideweary/MuseScore/pull/59): **_Ctrl+Enter_** will vertically stack a new harmony text with underline properties to ease achieving a "polychord" look. Update: Apparently MSS4 has since gotten something built in to do this now
+
+
+
 
 
 
@@ -282,8 +316,14 @@ See links for more information/possible demonstrations
 
 
 
+
+
 ### Toolbar Icons
 
+
++ [New Toolbar](/worldwideweary/MuseScore/pull/204): **Alternative Actions Toolbar**: Allows for more built-in commands to be manifest in toolbar area. Just need to add an icon and can bind to a shortcut command. Some examples include: Export, Reload, Toggle Keyboard, Reset Stretch, Reset Rhythm, Edit Style, etc.       
++ [New Command](/worldwideweary/MuseScore/issues/198): **Toggle Debug Options**: Skylines/Bounding Boxes/Segment Shapes/Broken Measures will show/unshow. When enabled, ticks as integers will also manifest in the status bar  
++ [New Command](/worldwideweary/MuseScore/issues/191) [Update](/worldwideweary/MuseScore/pull/215): **Reload Score**: Advanced preference allows either to discard any changes or save automatically without prompt, and then reload current score. Default is automatic discard, so this can be dangerous (suggestion: use toolbar only without shortcut).      
 + [Enable/Disable playback while editing](/Jojo-Schmitz/MuseScore/pull/423) 
 + [Enable/Disable mouse note-entry](/Jojo-Schmitz/MuseScore/pull/330)
 + [Toolbar Drop-down Menu](/worldwideweary/MuseScore/pull/138): **Override Colors**: provide easy access to override and other coloring options without requiring advanced preferences dialogue 
@@ -295,6 +335,8 @@ See links for more information/possible demonstrations
 
 ### Fingering Text
 
++ [Enhancement](/worldwideweary/MuseScore/issues/193): **Grace Notes*: Fingering edit mode will traverse grace notes  
++ [Enhancement](/worldwideweary/MuseScore/pull/179): **LH Guitar Style*: Above/Below ('x') will change from left-side to right-side  
 + [Enhancement](/worldwideweary/MuseScore/pull/60): **Upgraded Entry Mode**: for faster entry (auto-forward, tabbing, & chord skipping)  
 + [Enhancement](/worldwideweary/MuseScore/pull/115): Begin fingering entry on next note if starting on a rest  
 + [Advanced Preference](/worldwideweary/MuseScore/pull/115): Allow to force using single-voice layout algorithm all the time  
@@ -315,6 +357,8 @@ See links for more information/possible demonstrations
 
 ### Miscellaneous Fixes
 
++ [Fix](/worldwideweary/MuseScore/issues/184): **Reset:** Leading space is now included in the reset action      
++ [Fix](/worldwideweary/MuseScore/issues/181): **Beam Drawing:** Finally got rid of odd-ball jagged compaction of beams in certain scenarios     
 + [Fix](/worldwideweary/MuseScore/issues/9): **Inspector: Textline** inspector no longer clears itself when clicking into the text edit fields for **begin/continue/end**   
 + [Fix](/worldwideweary/MuseScore/pull/105): **Layout - Arpeggios**: When cross-staffing via Ctrl+Down, keep appropriate layout  
 + [Fix](/worldwideweary/MuseScore/pull/101): **Status Bar: Show characters**: More glyphs show normally when reading from text-base  
@@ -339,7 +383,10 @@ See links for more information/possible demonstrations
 + [File Save](/worldwideweary/MuseScore/pull/112): **Save**: includes new date tag for _last saved_ separate from creation date  
 + [New Command](/worldwideweary/MuseScore/pull/135): **Export MIDI (automatically)**: separate files for each part, with no dialogues  
 + [New Command](/worldwideweary/MuseScore/pull/176): **File > Close All**: Close all opened scores  
-+ [New File Menu](/worldwideweary/MuseScore/pull/176): **Save/Load Currently Opened Scores As Archived**: Similar to "Recent Score" list, but distinct with slightly more control of being able to manually store and reload them all at once.
++ [New File Menu](/worldwideweary/MuseScore/pull/176): **Save/Load Currently Opened Scores As Archived**: Similar to "Recent Score" list, but distinct with slightly more control of being able to manually store and reload them all at once. 
++ [New File Menu](/worldwideweary/MuseScore/pull/214): **Archive Scores**: Now allow for multiple sets  
++ [Export Dialogue](/worldwideweary/MuseScore/pull/204): **PDF Export Directory**: can be defined as distinct from the current working directory of an opened score           
+
 
 
 ## Speed Up
