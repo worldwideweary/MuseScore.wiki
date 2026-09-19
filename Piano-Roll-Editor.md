@@ -20,7 +20,7 @@ Piano Roll Editor (PRE) Upgrade
 
 **[ 2 ] Vertical Orientation** mode with a "falling" note view with horizontal keyboard
   - **Keyboard-aligned grid** option (vertical only) to attempt to bind the grid to the keyboard's sizing since there's a sort of "imbalance" of the keyboard in relation to perfectly separated grid lines
-  - Editing abilities still exist Vertical Orientation (not for viewing only)
+  - Editing abilities still exist in Vertical Orientation (it isn't for viewing only)
 
   - <img alt="image" src="https://github.com/user-attachments/assets/19e950f0-5315-4dc7-8ce9-a2ed907da658" />
 
@@ -76,11 +76,11 @@ Piano Roll Editor (PRE) Upgrade
 - This originally just was a read-out of selected pitch. It's been updated to allow entry. That's right, so there's now an ability to set an arbitrary number of notes of whatever pitch to become a particular pitch. Might be useful... 
 
 **[ 12 ] Auto Voice**
-- Instead of utilizing ties, make use of the available 4 voices per staff. 
+- Instead of utilizing ties by default, make use of the available 4 voices per staff. 
 - For example, this was performed merely by click-dragging (click-dragging updates the entry duration), 
 then regular clicks without having to change voices or anything else:
   - <img width="1023" height="213" alt="image" src="https://github.com/user-attachments/assets/369f12e6-6225-4211-8dfc-fdf3ff10f8cc" />
-
+- Still resorts to tying if the voicings are exhausted and nothing is compatible with an attempted note insert
 ***
 _Some of the following information may be redundant statements regarding the above_
 ***
@@ -138,7 +138,7 @@ Selecting:
 - **Selecting a note automatically switches the editing staff**, so add-note will then use that for where to place a new note
 - Immediately selects, instead of waiting for mouse-release button
 - Add Note Tool: **Shift+Click selects a note**.
-- Add Note Tool: **Shift+Drag does lasso selection**, the result will NOT updatte the editing staff like regular single selection.
+- Add Note Tool: **Shift+Drag does lasso selection**, the result will NOT update the editing staff like regular single selection.
 - **Highlighting of selected note gets higher z-order**, making sure another note that overlaps that time-domain doesn't draw above it
 
   
@@ -150,6 +150,9 @@ Editing:
 - Upgrade: Time/Measure position shows on "Cursor" label, where previously only the pitch showed
 - Upgrade: Zoom used to lose track of mouse position, but is corrected now 
 - Upgrade: Make sure to update ScoreView and adjustCanvasPosition for all activities having to do with selection (e.g, going to higher/lower pitch in chord failed to update), or editing positioning/pitch of a note. If the selection is a multi-selection, view defaults to the first item in that selection.
+  - For example, holding down the right-arrow:
+  - <img width="775" height="356" alt="scoreFollows" src="https://github.com/user-attachments/assets/ed0eef3c-cb37-4244-b486-10845093e2ec" />
+  - Stuff like this just didn't happen in the original PRE. You couldn't select the next note by pressing left/right. And if you did select a note in the PRE with the mouse, the score view would not update. 
 - Little fix: when dragging note edges, the mouse cursor would change when passing through the original edge position, which was confusing and rather useless. 
 - Upgrade: **Dotting toolbars did absolutely nothing for some reason**: they now affect input duration
 - Upgrade: **After placing a drag-lengthed note, the durations + augmentation dots will manifest the resulting duration** if the result will fit within that scheme, otherwise nothing will be toggled
