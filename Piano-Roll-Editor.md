@@ -22,6 +22,9 @@ Piano Roll Editor (PRE) Upgrade
   - **Keyboard-aligned grid** option (vertical only) to attempt to bind the grid to the keyboard's sizing since there's a sort of "imbalance" of the keyboard in relation to perfectly separated grid lines
   - Editing abilities still exist Vertical Orientation (not for viewing only)
 
+  - <img alt="image" src="https://github.com/user-attachments/assets/19e950f0-5315-4dc7-8ce9-a2ed907da658" />
+
+
 **[ 3 ] Display Scope**: not just limited to one-staff view anymore. View can include **entire part** or **entire score**
   - If opened without a score selection, default Scope will be the entire Score with first staff as editing staff
   - **Part view** is default for a staff, so a grand piano for instance will show both staves at once
@@ -41,7 +44,7 @@ Piano Roll Editor (PRE) Upgrade
   - `ui/pianoroll/[dark/light]/note/selected/color`
 - **Border color** of notes is customizable to be either lighter or a darker version of whatever the note color is in Advanced Preferences
   - `ui/pianoroll/coloring/noteBorder/lighter`
-- Reminder: **Dragging color* color is definable in Advanced Preferences
+- Reminder: **Dragging color** color is definable in Advanced Preferences
   - `ui/pianoroll/dark/note/drag/color`
 - **[7]** Toggle to **honor the custom coloring of noteheads** in the PRE
 - Right-click menu allows to **set/reset custom notehead color directly within PRE**
@@ -292,3 +295,5 @@ Note Style:
 
 
 …_probably forgot something_… 
+
+Hopefully it's useful. Long live the MuseScore 3.x series until they get something going better for the newer versions.
