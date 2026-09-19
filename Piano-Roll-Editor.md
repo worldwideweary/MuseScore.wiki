@@ -49,7 +49,7 @@ Piano Roll Editor (PRE) Upgrade
 - **Border color** of notes is customizable to be either lighter or a darker version of whatever the note color is in Advanced Preferences
   - `ui/pianoroll/coloring/noteBorder/lighter`
 - Reminder: **Dragging color** color is definable in Advanced Preferences
-  - `ui/pianoroll/dark/note/drag/color`
+  - `ui/pianoroll/[dark/light]/note/drag/color`
 - **[7]** Toggle to **honor the custom coloring of noteheads** in the PRE
 - Right-click menu allows to **set/reset custom notehead color directly within PRE**
 
