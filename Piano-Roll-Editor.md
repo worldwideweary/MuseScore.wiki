@@ -104,7 +104,17 @@ _Some of the following information may be redundant statements regarding the abo
   - `ui/pianoroll/playback/highlight/keyboard`
 - **Show selected notes** during editing on the keyboard also if advanced preference enabled
   - `ui/pianoroll/selection/highlight/keyboard`
-  - <img width="275" height="144" alt="verticalscroll" src="https://github.com/user-attachments/assets/0439df48-8cdc-4b6b-869a-d95c6e3cabe7" />
+  - <img alt="verticalscroll" src="https://github.com/user-attachments/assets/0439df48-8cdc-4b6b-869a-d95c6e3cabe7" />
+- The PRE is dockable also to the side, and additionally collapsible to the keyboard.
+  - For instance, it could be used as a Drum entry with collapsed view:
+  - <img alt="image" src="https://github.com/user-attachments/assets/64a79cc8-e05e-4979-99c2-a8b6149e49bf" />
+- Allows to expand the key length by 200% with Alt+Scrollwheel
+- Also can expand the key width
+  - <img width="501" height="103" alt="image" src="https://github.com/user-attachments/assets/4757e77d-3c43-40a3-9d0b-0803f6db3b28" />
+  - <img alt="image" src="https://github.com/user-attachments/assets/e5631ab5-9822-4ba1-874c-cf14094d3697" />
+
+- Note Entry is allowed, just like the OnScreen Keyboard. 
+- Should show user input from MIDI just like OnScreen Keyboard. 
 
  
 
@@ -291,12 +301,8 @@ Note Style:
 - There's an "Auto" version which will choose this diamond type for drumsets automatically, but it can be overriden as "Length" (rectangles)
 
 
-
-
-
-
 **Other Fixes**:
-- Timeline and Drum set will automatically be placed vertically stacked with the pianoroll editor
+- Timeline, Drumset Entry, and also Text Edit tools will automatically be placed vertically stacked with the pianoroll editor. Most things default to be horizontally laid out from what I could tell. I think Score Comparison Tool still stacks horizontally with it, but I'd advise against using that in conjunction with the PRE.
 
 - A really large score can be very very choppy when playing back. Efficiency updates have improved this tremendously, so like a 400 page score is fairly decent on playback. I would've like to have had achieved some "game like" smoothness but still haven't figured that out, but so far it's much better than it was. 
 
