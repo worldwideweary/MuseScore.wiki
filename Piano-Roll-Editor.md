@@ -69,15 +69,16 @@ Piano Roll Editor (PRE) Upgrade
   - <img width="270" height="243" alt="image" src="https://github.com/user-attachments/assets/051a2b17-d1ef-4433-95b1-32640b7a741f" />
 
 
-**[ 9 ] Regroup Voicing**
-- Attempt to reform voice 1-4 based on high-to-low qualities. Experimental, but useful now that there's Auto-Voice which doesn't do the standard tying behavior, but rather chooses a new voice if need be. 
+**[ 9 ] Regroup Voicing** (Action)
+- This attempts to reconfigure voice 1-4 based on high-to-low qualities. Experimental, but useful now that there's Auto-Voice which doesn't do the standard tying behavior: it rather chooses a new voice for note entry if need be. 
 
 **[ 10 ] Piano Roll Control toggle** This allows for making the top three toolbars invisible, particularly useful if the user wants the PRE for viewing purposes only:
 - <img width="645" height="492" alt="image" src="https://github.com/user-attachments/assets/36ac3817-db5a-47c5-bfe9-20a428adc2e1" />
+- Update: The whole PRE can collapse down to the size of the keyboard, so it can function quite literally as an OnScreen Keyboard replacement.
 
 
 **[ 11 ] Pitch Control**
-- This originally just was a read-out of selected pitch. It's been updated to allow entry. That's right, so there's now an ability to set an arbitrary number of notes of whatever pitch to become a particular pitch. Might be useful... 
+- This was originally just a read-out of selected pitch. It's been updated to allow entry. That's right, so there's now an ability to set an arbitrary number of notes of whatever pitch to become a particular pitch. Might be useful... 
 
 **[ 12 ] Auto Voice**
 - Instead of utilizing ties by default, make use of the available 4 voices per staff. 
@@ -112,6 +113,8 @@ _Some of the following information may be redundant statements regarding the abo
 - Also can expand the key width
   - <img width="501" height="103" alt="image" src="https://github.com/user-attachments/assets/4757e77d-3c43-40a3-9d0b-0803f6db3b28" />
   - <img alt="image" src="https://github.com/user-attachments/assets/e5631ab5-9822-4ba1-874c-cf14094d3697" />
+  - In other words:
+  - <img width="384" height="586" alt="resizeKeys" src="https://github.com/user-attachments/assets/7572abaf-8c64-49d4-8a78-0f35f5a1b80a" />
 
 - Note Entry is allowed, just like the OnScreen Keyboard. 
 - Should show user input from MIDI just like OnScreen Keyboard. 
@@ -308,5 +311,10 @@ Note Style:
 
 
 …_probably forgot something_… 
+
+
+And in no way is this an endorsement for smoking: There's a "paint" tool that allows for drawing more freely during drag-state: 
+<img width="390" height="324" alt="image" src="https://github.com/user-attachments/assets/25c268cc-ccda-4f56-b78a-710494233a34" />
+
 
 Hopefully it's useful. Long live the MuseScore 3.x series until they get something going better for the newer versions.
