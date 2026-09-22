@@ -8,6 +8,7 @@ Piano Roll Editor (PRE) Upgrade
   <img width="43" height="43" alt="image" src="https://github.com/user-attachments/assets/39cdbe2b-9f97-491e-bf25-5dcaa4097b1e" />  
   
 - **Dockable**: Keep it open and have it update its view in relation to ScoreView
+  - Dimensions will retain through instances of the application
 
 **Dockable widget**:
 
@@ -101,7 +102,7 @@ _Some of the following information may be redundant statements regarding the abo
 - The PRE is dockable also to the side, and additionally collapsible to the keyboard.
   - For instance, it could be used as a Drum entry with collapsed view:
   - <img alt="image" src="https://github.com/user-attachments/assets/64a79cc8-e05e-4979-99c2-a8b6149e49bf" />
-- Allows to expand the key length by 200% with Alt+Scrollwheel
+- Allows to expand the key length by 200% with Alt+Scrollwheel. Its length will be retained across applications
 - Also can expand the key width
   - <img width="501" height="103" alt="image" src="https://github.com/user-attachments/assets/4757e77d-3c43-40a3-9d0b-0803f6db3b28" />
   - <img alt="image" src="https://github.com/user-attachments/assets/e5631ab5-9822-4ba1-874c-cf14094d3697" />
@@ -246,15 +247,19 @@ Moving notes:
 **Levels Editor** (the thing below with draggable points) 
 - Visibility toggle to show/hide (saves room when not in use). This is remembered across MuseScore sessions
 - Live update during dragging also (preview data)
+- Shows corresponding note via temporary highlight when changing data:
 - Velocity (relative) is now the default option view, since it's more relevant
 - Lerping (drag-through) can apply to non-selection, so long as no selection exists, otherwise it applies only to that which is selected
 - Wider bars that are more easily grabbed for each node, but with that is the tradeoff that it's more difficult to begin
 	  "drag-sweep editing", so:
 - CTRL modifier will enable drag lerping, disabling any individual grabbing of nodes. Once lerping occurs, CTRL modifier is no longer required to continue lerping
 
-- CTRL Click will consolidate multiple notes' data at the same time duration
-- Shift Click will allow lerping multiple notes to take the same data starting with the first change
-		That might sound confusing, so a demonstration makes sense
+- CTRL Click will consolidate multiple notes' data at the same time duration. 
+  - Demonstration + temporary highlight:
+  - <img width="320" height="740" alt="temporaryHighlightAndCtrlSinglePoint" src="https://github.com/user-attachments/assets/fafc08df-8128-4cbe-80cd-9784c9d99397" />
+
+- Shift Click will allow lerping multiple notes to take the same data starting with the first change. Maybe that sounds confusing, but it isn't:
+  - <img width="500" height="740" alt="shiftLerp" src="https://github.com/user-attachments/assets/97d8ad7c-a785-4f1f-8e0f-25cb7260a829" />
 
 
 - Coloring scheme and note color is reflected in the Levels Editor
