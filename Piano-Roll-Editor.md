@@ -24,6 +24,8 @@ Piano Roll Editor (PRE) Upgrade
   - **Keyboard-aligned grid** option (vertical only) to attempt to bind the grid to the keyboard's sizing since there's a sort of "imbalance" of the keyboard in relation to perfectly separated grid lines
   - Editing abilities still exist in Vertical Orientation (it isn't for viewing only)
   - The Levels Editor also got a Vertical update to show vertically, though I find it rather odd and would stick with Horizontal for editing.
+  - Horizontal view can also show playback cursor at the threshold where the keyboard is, acting like Vertical mode slightly with this option enabled:
+    - `ui/pianoroll/playback/followAtKeyboard`
 
   
 
