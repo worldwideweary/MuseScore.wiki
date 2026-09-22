@@ -15,15 +15,16 @@ Piano Roll Editor (PRE) Upgrade
 
 
 **[ 1 ] Editable Staff**
-- Since the user can have multi-staff view, there has to be a defined "editing" staff. It automatically updates when a single note 	  is selected, but can also be manually chosen in the drop-down list. This is what dictates which staff a new note gets applied to in draw mode
+- The user can have entire score, part, or a peculiar staff in view, so there has to be a defined "editing" staff. The editing staff gets updated automatically when a single note is selected, but it can also be manually chosen in the drop-down list. This is what dictates which staff a new note gets applied to in draw mode.
 
 
 **[ 2 ] Vertical Orientation** mode with a "falling" note view with horizontal keyboard
+  - <img alt="image" src="https://github.com/user-attachments/assets/19e950f0-5315-4dc7-8ce9-a2ed907da658" />
   - **Keyboard-aligned grid** option (vertical only) to attempt to bind the grid to the keyboard's sizing since there's a sort of "imbalance" of the keyboard in relation to perfectly separated grid lines
   - Editing abilities still exist in Vertical Orientation (it isn't for viewing only)
+  - The Levels Editor also got a Vertical update to show vertically, though I find it rather odd and would stick with Horizontal for editing.
 
-  - <img alt="image" src="https://github.com/user-attachments/assets/19e950f0-5315-4dc7-8ce9-a2ed907da658" />
-
+  
 
 **[ 3 ] Display Scope**: not just limited to one-staff view anymore. View can include **entire part** or **entire score**
   - If opened without a score selection, default Scope will be the entire Score with first staff as editing staff
@@ -34,7 +35,7 @@ Piano Roll Editor (PRE) Upgrade
   - Before was permanently showing, possibly taking up vertical room
   - To reiterate, this thing down below:
     - <img width="827" height="371" alt="image" src="https://github.com/user-attachments/assets/3c0cf81e-1409-448f-aaac-b72ada7c4c17" />
-
+  - It reacts with more 'live' updates related to note editing. In fact, the entire Piano Roll Editor is more 'live' feeling now
 
 **[ 5 ] Coloring Scheme**
 - **Voicing**: (uses standard Voice 1-4 coloring editable in Advanced Preferences)
@@ -91,15 +92,6 @@ _Some of the following information may be redundant statements regarding the abo
 ***
 
 
-- **Editing**: 
-  - Now attempts to ensure pitch range visibility of notes when first activated. Original PRE could be totally off at times
-
-  - There are now three toolbar rows instead of two to conserve horizontal space. These can all be hidden by way of a chevron button which resides by the Keyboard **[10]** itself (on top in horizontal, to the left in vertical view)
-
-- Icons in toolbars now follow the MuseScore icon width/height in Preferences
-
-- Pianoroll View updates automatically when switching scores
-
 **Keyboard**:
 - **Playback highlighting** following color-scheme + note coloring if advanced preference enabled
   - `ui/pianoroll/playback/highlight/keyboard`
@@ -120,11 +112,6 @@ _Some of the following information may be redundant statements regarding the abo
 - Should show user input from MIDI just like OnScreen Keyboard. 
 
  
-
-
-
-
-
 
 
 
@@ -159,7 +146,14 @@ Selecting:
 - **Highlighting of selected note gets higher z-order**, making sure another note that overlaps that time-domain doesn't draw above it
 
   
-Editing:
+**Editing**:
+  - Now attempts to ensure pitch range visibility of notes when first activated. Original PRE could be totally off at times
+
+  - There are now three toolbar rows instead of two to conserve horizontal space. These can all be hidden by way of a chevron button which resides by the Keyboard **[10]** itself (on top in horizontal, to the left in vertical view)
+
+- Icons in toolbars now follow the MuseScore icon width/height in Preferences
+
+- Pianoroll View updates automatically when switching scores
 - Upgrade: previously, if destination voice didn't exist, switching to another voice failed
 - Upgrade: expand voice 2-4 rests if need be to allow adding notes where previously it failed
 - Upgrade: keeps active selection after performing a bulk-note (list-selection) drag 
