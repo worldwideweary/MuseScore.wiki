@@ -318,4 +318,10 @@ And in no way is this an endorsement for smoking: There's a "paint" tool that al
 <img width="390" height="324" alt="image" src="https://github.com/user-attachments/assets/25c268cc-ccda-4f56-b78a-710494233a34" />
 
 
+P.S.
+`ui/piano/userInputColor`
+- Defines color of note input from MIDI and when clicking the Keyboard
+
+
+
 Hopefully it's useful. Long live the MuseScore 3.x series until they get something going better for the newer versions.
