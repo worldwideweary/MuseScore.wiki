@@ -113,7 +113,7 @@ _Some of the following information may be redundant statements regarding the abo
 
 - Note Entry is allowed, just like the OnScreen Keyboard. 
 - Should show user input from MIDI just like OnScreen Keyboard. 
-
+- Glissando style preview is allowed: swipe across works unlike the OSK which sticks to one key only
  
 
 
