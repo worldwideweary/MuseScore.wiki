@@ -16,7 +16,7 @@ Piano Roll Editor (PRE) Upgrade
 
 
 **[ 1 ] Editable Staff**
-- The user can have entire score, part, or a peculiar staff in view, so there has to be a defined "editing" staff. The editing staff gets updated automatically when a single note is selected, but it can also be manually chosen in the drop-down list. This is what dictates which staff a new note gets applied to in draw mode.
+- The user can have **entire score**, **part**, or a peculiar **staff** in view, so there has to be a defined "editing" staff. The editing staff gets updated automatically when a single note is selected, but it can also be manually chosen in the drop-down list. This is what dictates which staff a new note gets applied to in draw mode.
 
 
 **[ 2 ] Vertical Orientation** mode with a "falling" note view with horizontal keyboard
