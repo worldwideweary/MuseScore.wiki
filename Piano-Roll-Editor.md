@@ -3,7 +3,7 @@
 Piano Roll Editor (PRE) Upgrade
 ***
 
-- Now activatable with toolbar icon (and command shortcut: `"toggle-piano-roll"`) 
+- Activate with new toolbar icon (and command shortcut: `toggle-piano-roll`) 
   
   <img width="43" height="43" alt="image" src="https://github.com/user-attachments/assets/39cdbe2b-9f97-491e-bf25-5dcaa4097b1e" />  
   
@@ -35,7 +35,7 @@ Piano Roll Editor (PRE) Upgrade
   - If user wants to limit view to only one staff, that's possible by switching to Staff scope
 
 **[ 4 ] Levels Editor Toggle**
-  - Before was permanently showing, possibly taking up vertical room
+  - Instead of needing to drag it down out of sight, there's a toggle to hide/show
   - To reiterate, this thing down below:
     - <img width="827" height="371" alt="image" src="https://github.com/user-attachments/assets/3c0cf81e-1409-448f-aaac-b72ada7c4c17" />
   - It reacts with more 'live' updates related to note editing. In fact, the entire Piano Roll Editor is more 'live' feeling now
@@ -104,7 +104,7 @@ _Some of the following information may be redundant statements regarding the abo
 - The PRE is dockable also to the side, and additionally collapsible to the keyboard.
   - For instance, it could be used as a Drum entry with collapsed view:
   - <img alt="image" src="https://github.com/user-attachments/assets/64a79cc8-e05e-4979-99c2-a8b6149e49bf" />
-- Allows to expand the key length by 200% with Alt+Scrollwheel. Its length will be retained across applications
+- Allows to expand the key length by 225% with Alt+Scrollwheel, or down to 75%. Its length will be retained across applications
 - Also can expand the key width
   - <img width="501" height="103" alt="image" src="https://github.com/user-attachments/assets/4757e77d-3c43-40a3-9d0b-0803f6db3b28" />
   - <img alt="image" src="https://github.com/user-attachments/assets/e5631ab5-9822-4ba1-874c-cf14094d3697" />
@@ -114,6 +114,7 @@ _Some of the following information may be redundant statements regarding the abo
 - Note Entry is allowed, just like the OnScreen Keyboard. 
 - Should show user input from MIDI just like OnScreen Keyboard. 
 - Glissando style preview is allowed: swipe across works unlike the OSK which sticks to one key only
+- Velocity preview when clicking: area towards bottom-edge is loudest, top-edge being quietest 
  
 
 
@@ -141,7 +142,7 @@ _Some of the following information may be redundant statements regarding the abo
 
 
 
-Selecting:
+**Selecting**:
 - **Selecting a note automatically switches the editing staff**, so add-note will then use that for where to place a new note
 - Immediately selects, instead of waiting for mouse-release button
 - Add Note Tool: **Shift+Click selects a note**.
