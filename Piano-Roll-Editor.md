@@ -309,7 +309,9 @@ Note Style:
 **Other Fixes**:
 - Timeline, Drumset Entry, and also Text Edit tools will automatically be placed vertically stacked with the pianoroll editor. Most things default to be horizontally laid out from what I could tell. I think Score Comparison Tool still stacks horizontally with it, but I'd advise against using that in conjunction with the PRE.
 
-- A really large score can be very very choppy when playing back. Efficiency updates have improved this tremendously, so like a 400 page score is fairly decent on playback. I would've like to have had achieved some "game like" smoothness but still haven't figured that out, but so far it's much better than it was. 
+- A really large score can be very very choppy when playing back in 3.6.2 or even the updated 3.7-Evolution. Efficiency updates have improved this tremendously, so like a 400 page score is fairly decent on playback. I would've like to have had achieved some "game like" smoothness but still haven't figured that out, but so far it's much better than it was. 
+
+- Placing a note within the domaion of MMRests would cause crashes in 3.6.2, and weird behavior in 3.7-Evolution. This should work just fine now with Add note and Paint note modes.  
 
 
 …_probably forgot something_… 
