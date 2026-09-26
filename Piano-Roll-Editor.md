@@ -114,7 +114,7 @@ _Some of the following information may be redundant statements regarding the abo
 - Note Entry is allowed, just like the OnScreen Keyboard. 
 - Should show user input from MIDI just like OnScreen Keyboard. 
 - Glissando style preview is allowed: swipe across works unlike the OSK which sticks to one key only
-- Velocity preview when clicking: area towards bottom-edge is loudest, top-edge being quietest 
+- Velocity preview when clicking: area towards bottom-edge is loudest, top-edge being quietest. When performing Note-Entry, however, the default (e.g. absolute 80) is utilized.
  
 
 
