@@ -43,7 +43,7 @@ Piano Roll Editor (PRE) Upgrade
 **[ 5 ] Coloring Scheme**
 - **Voicing**: (uses standard Voice 1-4 coloring editable in Advanced Preferences)
 - **Staff**:  Per-staff coloring (up to 4 staves of instrument can be distinguished in Advanced Preferences
-  - ui/pianoroll/note/unselected/color/staff1 - staff4
+  - `ui/pianoroll/note/unselected/color/[staff1-staff4]`
 - **Instrument**: per instrument coloring based on Mixer color
 - For some reason, the 2024 update in 3.7-Evolution hard-coded the coloring scheme to be non-definable four-voicings that were not in accord with the actual Advanced Preference voicing colors. Also, it forced a purple color when attempting to show actual Note Events. That's no longer the case with these options here. User has control.
 
